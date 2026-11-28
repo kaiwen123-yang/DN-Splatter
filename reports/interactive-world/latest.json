@@ -3,7 +3,7 @@
   "stage": "interactive-world",
   "status": "running",
   "run_id": "interactive-world-20261128-v1",
-  "observed_at": "2026-11-29T03:19:09+08:00",
+  "observed_at": "2026-11-29T03:25:00+08:00",
   "timezone": "Asia/Shanghai",
   "run_directory": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1",
   "source_baseline": "f10e91805877b197d49107347844b675df856d3f",
@@ -14,28 +14,28 @@
     "mandatory_vr_runs": 2,
     "generated_episodes": 1536
   },
-  "actual_new_training_updates_lower_bound": 949800,
-  "durable_training_updates": 940000,
+  "actual_new_training_updates_lower_bound": 962800,
+  "durable_training_updates": 950000,
   "host": {
-    "time": "2026-11-29T03:19:09+08:00",
+    "time": "2026-11-29T03:25:00+08:00",
     "cpu_quota": 25,
-    "cgroup_total_bytes": 82359881728,
+    "cgroup_total_bytes": 83106017280,
     "cgroup_limit_bytes": 128849018880,
-    "clean_inactive_file_bytes": 18702352384,
-    "cgroup_working_bytes": 63657529344,
-    "cgroup_nonclean_bytes": 10982952960,
-    "cgroup_anon_bytes": 9698750464,
-    "cgroup_file_bytes": 71442583552,
-    "cgroup_dirty_bytes": 90112,
-    "cpu_usage_usec": 188447024610,
-    "ram_available_bytes": 65191489536,
-    "ram_available_for_mesh_bytes": 86785749649,
+    "clean_inactive_file_bytes": 19405025280,
+    "cgroup_working_bytes": 63700992000,
+    "cgroup_nonclean_bytes": 11020980224,
+    "cgroup_anon_bytes": 9734864896,
+    "cgroup_file_bytes": 72150736896,
+    "cgroup_dirty_bytes": 135168,
+    "cpu_usage_usec": 189725345440,
+    "ram_available_bytes": 65148026880,
+    "ram_available_for_mesh_bytes": 86747722385,
     "retained_dataset_bytes": 30364159343,
     "file_mapped_bytes": 716156928,
     "gpu_total_bytes": 102641958912,
-    "gpu_free_bytes": 83207651328,
-    "gpu_util_percent": 100,
-    "disk_free_bytes": 337083265024
+    "gpu_free_bytes": 83260080128,
+    "gpu_util_percent": 94,
+    "disk_free_bytes": 336474345472
   },
   "coordinator_pid": 72372,
   "protocol": "interactive-world-20261128-v1",
@@ -111,7 +111,7 @@
     },
     "C": {
       "status": "running",
-      "mandatory_updates_lower_bound": 619800,
+      "mandatory_updates_lower_bound": 632800,
       "mandatory_updates_target": 1200000,
       "variants": {
         "R0C": {
@@ -474,7 +474,7 @@
         },
         "R2": {
           "durable_updates": 160000,
-          "verified_updates_lower_bound": 163700,
+          "verified_updates_lower_bound": 167900,
           "training_complete": false,
           "evaluation_complete": false,
           "phase": "train",
@@ -484,14 +484,14 @@
           "status": "running",
           "reason": "running",
           "resources": {
-            "utc": "2026-11-28T19:19:00.824798+00:00",
+            "utc": "2026-11-28T19:24:58.590635+00:00",
             "pid": 61438,
             "torch_reserved_peak": 14881390592,
             "torch_allocated_peak": 14776887296,
             "torch_threads": 1,
-            "cgroup_current_bytes": 82359709696,
-            "cgroup_anon_bytes": 9698750464,
-            "cgroup_file_bytes": 71442444288,
+            "cgroup_current_bytes": 83077419008,
+            "cgroup_anon_bytes": 9706844160,
+            "cgroup_file_bytes": 72150708224,
             "pss_bytes": 2852699136,
             "rss_bytes": 3165147136,
             "uss_bytes": 2747641856
@@ -578,7 +578,7 @@
         },
         "R3": {
           "durable_updates": 100000,
-          "verified_updates_lower_bound": 100300,
+          "verified_updates_lower_bound": 104900,
           "training_complete": false,
           "evaluation_complete": false,
           "phase": "train",
@@ -588,14 +588,14 @@
           "status": "running",
           "reason": "running",
           "resources": {
-            "utc": "2026-11-28T19:19:05.186721+00:00",
+            "utc": "2026-11-28T19:24:54.539790+00:00",
             "pid": 115079,
             "torch_reserved_peak": 14927527936,
             "torch_allocated_peak": 14802693120,
             "torch_threads": 1,
-            "cgroup_current_bytes": 82359529472,
-            "cgroup_anon_bytes": 9698750464,
-            "cgroup_file_bytes": 71442526208,
+            "cgroup_current_bytes": 83066052608,
+            "cgroup_anon_bytes": 9695916032,
+            "cgroup_file_bytes": 72150646784,
             "pss_bytes": 2921519104,
             "rss_bytes": 3284779008,
             "uss_bytes": 2776555520
@@ -651,8 +651,8 @@
           }
         },
         "R4": {
-          "durable_updates": 110000,
-          "verified_updates_lower_bound": 115800,
+          "durable_updates": 120000,
+          "verified_updates_lower_bound": 120000,
           "training_complete": false,
           "evaluation_complete": false,
           "phase": "train",
@@ -662,14 +662,14 @@
           "status": "running",
           "reason": "running",
           "resources": {
-            "utc": "2026-11-28T19:19:01.816025+00:00",
+            "utc": "2026-11-28T19:24:42.032440+00:00",
             "pid": 75575,
             "torch_reserved_peak": 14927527936,
             "torch_allocated_peak": 14802693120,
             "torch_threads": 1,
-            "cgroup_current_bytes": 82359476224,
-            "cgroup_anon_bytes": 9698750464,
-            "cgroup_file_bytes": 71442460672,
+            "cgroup_current_bytes": 82456330240,
+            "cgroup_anon_bytes": 9695911936,
+            "cgroup_file_bytes": 71541493760,
             "pss_bytes": 2810959872,
             "rss_bytes": 3125026816,
             "uss_bytes": 2706608128
@@ -1426,28 +1426,28 @@
   },
   "noon_progress": {
     "planning_target": "2026-11-29T12:00:00+08:00",
-    "remaining_hall_updates": 580200,
+    "remaining_hall_updates": 567200,
     "required_hall_updates_per_hour_with_tail": {
-      "0h": 66836.9,
-      "1h": 75538.7,
-      "2h": 86845.5,
-      "3h": 102132.9
+      "0h": 66081.6,
+      "1h": 74795.6,
+      "2h": 86157.0,
+      "3h": 101588.1
     },
     "last_30_minutes": {
-      "start": "2026-11-29T02:49:11+08:00",
-      "end": "2026-11-29T03:19:09+08:00",
+      "start": "2026-11-29T02:55:02+08:00",
+      "end": "2026-11-29T03:25:00+08:00",
       "samples": 88,
       "seconds": 1798.0,
       "net_updates": {
         "R0C": 0,
         "R1": 0,
-        "R2": 20400,
-        "R3": 23100,
-        "R4": 21800,
+        "R2": 20500,
+        "R3": 23200,
+        "R4": 21700,
         "R5": 0
       },
-      "hall_updates_per_hour": 130745.3,
-      "mean_gpu_util_percent": 96.47
+      "hall_updates_per_hour": 130945.5,
+      "mean_gpu_util_percent": 96.16
     }
   }
 }
