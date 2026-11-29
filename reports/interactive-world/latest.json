@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
   "stage": "interactive-world",
-  "status": "running",
+  "status": "completed",
   "run_id": "interactive-world-20261128-v1",
-  "observed_at": "2026-11-29T08:59:45+08:00",
+  "observed_at": "2026-11-29T09:21:08+08:00",
   "timezone": "Asia/Shanghai",
   "run_directory": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1",
   "source_baseline": "f10e91805877b197d49107347844b675df856d3f",
@@ -17,25 +17,25 @@
   "actual_new_training_updates_lower_bound": 1530000,
   "durable_training_updates": 1530000,
   "host": {
-    "time": "2026-11-29T08:59:45+08:00",
+    "time": "2026-11-29T09:21:08+08:00",
     "cpu_quota": 25,
-    "cgroup_total_bytes": 75014701056,
+    "cgroup_total_bytes": 68330729472,
     "cgroup_limit_bytes": 128849018880,
-    "clean_inactive_file_bytes": 13021761536,
-    "cgroup_working_bytes": 61992939520,
-    "cgroup_nonclean_bytes": 2625953792,
-    "cgroup_anon_bytes": 1697316864,
-    "cgroup_file_bytes": 72388775936,
+    "clean_inactive_file_bytes": 9121984512,
+    "cgroup_working_bytes": 59208744960,
+    "cgroup_nonclean_bytes": 1269379072,
+    "cgroup_anon_bytes": 352813056,
+    "cgroup_file_bytes": 67061358592,
     "cgroup_dirty_bytes": 0,
-    "cpu_usage_usec": 250432753546,
-    "ram_available_bytes": 66856079360,
-    "ram_available_for_mesh_bytes": 95397884561,
+    "cpu_usage_usec": 255040889277,
+    "ram_available_bytes": 69640273920,
+    "ram_available_for_mesh_bytes": 97214722705,
     "retained_dataset_bytes": 30364159343,
-    "file_mapped_bytes": 461021184,
+    "file_mapped_bytes": 757760,
     "gpu_total_bytes": 102641958912,
-    "gpu_free_bytes": 101972967424,
+    "gpu_free_bytes": 101976113152,
     "gpu_util_percent": 0,
-    "disk_free_bytes": 259402797056
+    "disk_free_bytes": 247003811840
   },
   "coordinator_pid": 72372,
   "protocol": "interactive-world-20261128-v1",
@@ -110,7 +110,7 @@
       }
     },
     "C": {
-      "status": "running",
+      "status": "completed",
       "mandatory_updates_lower_bound": 1200000,
       "mandatory_updates_target": 1200000,
       "variants": {
@@ -989,13 +989,13 @@
           "durable_updates": 240000,
           "verified_updates_lower_bound": 240000,
           "training_complete": true,
-          "evaluation_complete": false,
+          "evaluation_complete": true,
           "phase": "evaluate",
-          "pid": 287553,
+          "pid": null,
           "log": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/logs/evaluate-20261129T005925-287545.log",
-          "exit_code": null,
-          "status": "running",
-          "reason": "running",
+          "exit_code": 0,
+          "status": "completed",
+          "reason": "evaluation receipt present",
           "resources": {
             "utc": "2026-11-29T00:58:42.291804+00:00",
             "pid": 164255,
@@ -1131,6 +1131,23 @@
                   "sha256": "3c59293e5c1d3bd03114fa7b67c6c153432288f8ed385c1fe475816a49c635da"
                 }
               }
+            ],
+            "test": [
+              {
+                "step": 239999,
+                "images": 184,
+                "reference_pixels": 29100252,
+                "invalid": 0,
+                "psnr": 24.671482241672017,
+                "mae_m": 0.12107921551037289,
+                "p95_m": 0.4164314270019531,
+                "correct_10cm_fraction": 0.7295914138475502,
+                "source": {
+                  "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/test/step-000239999.json",
+                  "bytes": 755060,
+                  "sha256": "f05b07acdf6097e16023a3971fe5abfe660970b2287c96a171101ed2ad66dd2f"
+                }
+              }
             ]
           }
         },
@@ -1217,7 +1234,7 @@
       ]
     },
     "F": {
-      "status": "running",
+      "status": "completed",
       "external_evaluation": "Faro",
       "variants": {
         "VR0C": {
@@ -1639,6 +1656,11 @@
       "bytes": 1785,
       "sha256": "62d7c00b0b640a07b6cc9cc7143493b45c7f406059a4181de294eaf6e7192a52"
     },
+    "c_dn/R5/evaluation/complete.json": {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/complete.json",
+      "bytes": 1785,
+      "sha256": "3a3c3b8246f543d05a5ab7b3470d829d57d5cfa6eaf5f0c611e8ca8f68baa57f"
+    },
     "f_vr/VR0C/training_complete.json": {
       "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/training_complete.json",
       "bytes": 629,
@@ -1854,7 +1876,8 @@
   "links": {
     "plan": "docs/17_interactive_world_plan.md",
     "daily_log": "DAILY_RESEARCH_LOG.md",
-    "report": "reports/interactive-world/20261128-v1/README.md"
+    "report": "reports/interactive-world/20261128-v1/README.md",
+    "final_report": "reports/interactive-world/20261128-v1/final/report.md"
   },
   "noon_progress": {
     "planning_target": "2026-11-29T12:00:00+08:00",
@@ -1863,23 +1886,31 @@
       "0h": 0.0,
       "1h": 0.0,
       "2h": 0.0,
-      "3h": 0.0
+      "3h": null
     },
     "last_30_minutes": {
-      "start": "2026-11-29T08:29:55+08:00",
-      "end": "2026-11-29T08:59:45+08:00",
-      "samples": 89,
-      "seconds": 1790.0,
+      "start": "2026-11-29T08:51:17+08:00",
+      "end": "2026-11-29T09:21:08+08:00",
+      "samples": 88,
+      "seconds": 1791.0,
       "net_updates": {
         "R0C": 0,
         "R1": 0,
         "R2": 0,
         "R3": 0,
         "R4": 0,
-        "R5": 36800
+        "R5": 9700
       },
-      "hall_updates_per_hour": 74011.2,
-      "mean_gpu_util_percent": 39.6
+      "hall_updates_per_hour": 19497.5,
+      "mean_gpu_util_percent": 14.47
+    }
+  },
+  "final_delivery": {
+    "status": "completed",
+    "index": {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_evaluation/final_delivery/index.json",
+      "bytes": 877,
+      "sha256": "4e93eca7ed4357eeae054fc1064c4c9ab38af3eb9339debf9baa6385b8ee91d6"
     }
   }
 }

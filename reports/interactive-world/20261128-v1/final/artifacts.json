@@ -1,0 +1,3417 @@
+{
+  "run_id": "interactive-world-20261128-v1",
+  "status": "completed",
+  "files": 365,
+  "nested_indices": "Dataset shards and per-frame outputs are indexed by their own verified manifests.",
+  "artifacts": [
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/boundary/manifest.json",
+      "bytes": 257928,
+      "sha256": "d9cf21e1d2b88cb125f8420d3b37835c531238590fc290994cf9883d3d6b2a49",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/masked_manifest.json",
+      "bytes": 703031,
+      "sha256": "edbf7cc7a285f09aac20017f4a4c046924e61973a4561e8de33d3ce14f369e4a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/natural_manifest.json",
+      "bytes": 217523,
+      "sha256": "b3f6264e6f24221c88797af12de0483665030e6f57e86bc7e39cbdf76786fb28",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/quality/summary.json",
+      "bytes": 326311,
+      "sha256": "1e4da2862a92f1bdfdfa4fb83eee22a654d5cc2ee91fc1a21dbe18ba44efce5f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/status/A_R3.json",
+      "bytes": 115,
+      "sha256": "532ef6258c7d11cbb29a42d95a27b3f112688706d6dc0d2ba40cfff03565c8f6",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/status/A_VR_adapt.json",
+      "bytes": 121,
+      "sha256": "2f268297b2677e6fa4c4a0aa9502c769d402591564821f85f524666ab945c239",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/supervision/R1/manifest.json",
+      "bytes": 391846,
+      "sha256": "970c9c23714b689a5ef1622d480425d8411e3d068656b9802e24af50b708e692",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/supervision/R2/manifest.json",
+      "bytes": 392986,
+      "sha256": "522b0da146a2a169974ddccc63559a04a2180e02649a8c3c9da16521551b9b0f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/supervision/R3/manifest.json",
+      "bytes": 406625,
+      "sha256": "1153a38d8d64bf8b3b75d22f60f4997d695bd2a49379f1ec29c7f971f8602d53",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/vr_transfer/hall_fold0_zero_shot.json",
+      "bytes": 643262,
+      "sha256": "9b8243bbdb376acf54dc9cbd67252f5e4900bd12d3a3df14174610405f850eb8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/vr_transfer/vr_train_only_adaptation.json",
+      "bytes": 657747,
+      "sha256": "0bfb725d7163bf86a78d8761fb7afb3fc8ab44701af20c196c29cd8f5eea847a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/b_map/ordered_stream/verified.json",
+      "bytes": 2450,
+      "sha256": "644b3c1d27e893e3ff7f87dc463989fe64fd0df412423ba923204beac8d11405",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt",
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/b_map/pose/accepted.json",
+      "bytes": 4157,
+      "sha256": "8939457c53792f1c740dc23f5db507861dbb9d8c4cdecff0876a96080a5ff10b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/b_map/pose/matches_complete.json",
+      "bytes": 303,
+      "sha256": "3a0045e990173b592ad7397817a0ba56b9e457bcb21becba20d0ffe5933b8ade",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/b_map/scale/audit.json",
+      "bytes": 12032,
+      "sha256": "7622d68f9f0857582b51367e939740f67f8d42dfa106adae4693d15a556d6857",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/complete.json",
+      "bytes": 1794,
+      "sha256": "fc64ea4043872e5806f318683db7dd77794f454e0c0e949906ed641624f905ed",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/test/step-000209999.json",
+      "bytes": 754784,
+      "sha256": "7ab34896a19ef5a3a0e0b2e8816793a72398b34f7885ee6c501b121d54e5239f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/test/step-000239999.json",
+      "bytes": 754794,
+      "sha256": "0d1e753e63dce6fcc39497cd12ba219d2cd7880f256f5d34fc940573d2899873",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/test_complete.json",
+      "bytes": 52,
+      "sha256": "f91bddd93ec7d8f0d106ae6fc4c147e28f4b5e2d8068ae122374d08c1775d4bd",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt",
+        "hall final pipeline product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/test_model_tsdf.json",
+      "bytes": 103388,
+      "sha256": "f79160ecefdc73f1fff4cf1e060b837d9062202385f49f1ecd4ca0223809ceff",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/test_supported_poisson.json",
+      "bytes": 103286,
+      "sha256": "04634e0748af7162fbd2f793228494c67a2231157d2acc886652402268c74f80",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000029999.json",
+      "bytes": 754098,
+      "sha256": "e07fd01ea02bfcd098994346f844a8f44f0eb8aac5665ee2d0677874435918ba",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000059999.json",
+      "bytes": 754006,
+      "sha256": "f17fcbeeb3096f7ecda99288af8faf0169c87fd030e6688ca8c502a001ee1969",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000089999.json",
+      "bytes": 754201,
+      "sha256": "39225c6d471994b99803b33f968413863a8f6e0917c4e9e15f69db95fb4fece7",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000119999.json",
+      "bytes": 754071,
+      "sha256": "326dcaa3d864f8b195bf3d195581ba8e265fa4f4f27874dc32b2565ca0a2497f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000149999.json",
+      "bytes": 754020,
+      "sha256": "a3df7d0775a118521e8d2698033b0c67599f9031cb1def9e522514a24b3a9e4a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000179999.json",
+      "bytes": 754084,
+      "sha256": "3a2b514baa344b5afe26a0cbbae68be349f2fe4212ba014da8c339b71712ba2c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000209999.json",
+      "bytes": 754164,
+      "sha256": "df34eaaff866a45219bc51bca19c06cc0092fe7da572c85a2c018003328316fc",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val/step-000239999.json",
+      "bytes": 754119,
+      "sha256": "113b275485a9c02124ae647b84777720d350830932c3b912f1e1f95a0425114a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val_model_tsdf.json",
+      "bytes": 103365,
+      "sha256": "48a6cd01e2a8d59d952e535c885c223469e6d3dc0b4bc6c911d5b989094df033",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/evaluation/val_supported_poisson.json",
+      "bytes": 103297,
+      "sha256": "1e2fad492704d015caff630f14ba213ebc35616a18937781073699331e753b4c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/media/full.mp4",
+      "bytes": 146880658,
+      "sha256": "713a1d6475a831c5ff93f353bcf533d0c6a007ba179b8d94085d19c86d5b1daa",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R0C full video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/media/local_geometry.json",
+      "bytes": 13226,
+      "sha256": "7de88c08891f884d3b8b84ec8d757a47f43dc85be433ee538c9309a147bab09b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/media/receipt.json",
+      "bytes": 1028,
+      "sha256": "de663ca80cb88dcdbc9ad5fbc63724a05f0ffedfb965917e0ed6e94e01718389",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/media/summary.mp4",
+      "bytes": 146913889,
+      "sha256": "00a460f56809444508f1ba5c0dc908f023e27d4c0412b337856bac78fabeca11",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R0C summary video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/meshes/export_freeze.json",
+      "bytes": 529,
+      "sha256": "bedeb3c20edcdafeb220eb1a5342e2bac5a3e8696468a408dc784bd0f4ee930a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/meshes/model_tsdf.ply",
+      "bytes": 2016407413,
+      "sha256": "44408dbfb1a091916f394a2f53d426f8a9925ca44335c2a98ce3d6f1e850d173",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R0C model_tsdf mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/meshes/supported/supported.ply",
+      "bytes": 554588996,
+      "sha256": "33047b235631f167fd92d06ff8e4bf6a9dc9da043c62cbee9bc1eb159aa85944",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R0C supported_poisson mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/state/checkpoint.json",
+      "bytes": 346,
+      "sha256": "786eb8741d31802506bf0021330e1e313d3bad03d3d43757adb1ab2eaefc6cda",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/state/selection.json",
+      "bytes": 3156,
+      "sha256": "7aaa002eef2c5ae468844475d040884fc260fc4a1895da15e81d1cfe73b85fcc",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 857487681,
+      "sha256": "0e12d07f24721837b1a011f6bfc082137df10d9d5bed570db381a2894a50e605",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 871383937,
+      "sha256": "ddade9083735a023a1c7bf73e502d0260fe37abb07522ae046806cf00786a8da",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 685569217,
+      "sha256": "fec62715972ab147256256fda864595a10e4e3af9586e49e3e93a18b6494d3cc",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000039999.ckpt",
+      "bytes": 755313921,
+      "sha256": "eb203cf038c062220006c539217479775d1cca478617c42b85ed4e118b8a7ed3",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000049999.ckpt",
+      "bytes": 771833601,
+      "sha256": "c7fd83f80ee779a1a23b5d96a1a3eb2390a518b63779ba84f103992b49ff7f2a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000059999.ckpt",
+      "bytes": 578467777,
+      "sha256": "678946ea00bb9ecdd38ae2802479a1bec3086929d07a9eb41b49b803639aef29",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000069999.ckpt",
+      "bytes": 625250561,
+      "sha256": "cdd5ab2615d90b210af08f495720ebe2c175b725147384d53c5514d6e8b31b5d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000079999.ckpt",
+      "bytes": 520006145,
+      "sha256": "9ca32eeb6d72f156c52d29a4a42c6d33015f018a5008a46f2d29326fed7e1c5e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000089999.ckpt",
+      "bytes": 580386113,
+      "sha256": "be1bbb25d534dad7e4c3e3abf7f26746b403a644fc8bf9e54ae108fe824c14ee",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000099999.ckpt",
+      "bytes": 593126849,
+      "sha256": "be7ebbec8d1609bff337c013575061c5f92699af53f4bb10c655f5a44446d504",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000109999.ckpt",
+      "bytes": 525140033,
+      "sha256": "8369593b7bd4ff46ec305f428cb16c3805050610389b54b2142594535dd1494a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000119999.ckpt",
+      "bytes": 559750593,
+      "sha256": "d173c11fdd847d7f74c0a632815069c86886fc133364111ad4ed93b6987f767a",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000129999.ckpt",
+      "bytes": 550895285,
+      "sha256": "57bf6783bf33d209e45705f95293e5bd8d9be9369f470e3f4790924da7efa7eb",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000139999.ckpt",
+      "bytes": 550896309,
+      "sha256": "d446805e2f3f267bfd91a33614a27dcf24f21d68d5a7d964c9ebf489d9627d77",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000149999.ckpt",
+      "bytes": 550897269,
+      "sha256": "9cec3daaf671fe49421ed0290083a78cb48469bfbb366e3a65658ca9c1900b2d",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000159999.ckpt",
+      "bytes": 550898229,
+      "sha256": "4c2d5eaa9d0bfa32ffd09135fbc13a5e0f66ec410be70bc58e1d121281c90d64",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000169999.ckpt",
+      "bytes": 550899317,
+      "sha256": "4022d85070c949dd58a3c202b820eb2608a20a69d182e2b28d4a372a21a00b37",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000179999.ckpt",
+      "bytes": 550895989,
+      "sha256": "4801d79a1a31a24da6ff76a368d1549752ea5769451ec88818493388a8db582b",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000189999.ckpt",
+      "bytes": 550897013,
+      "sha256": "21149b708ab1bfa02893e7023cc7b084090bd7319ccda0c8092fcadc1f0b231a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000199999.ckpt",
+      "bytes": 550897973,
+      "sha256": "eca460c285b9799bcebae8cd50c637a3ffe8c32e253e82d5b2a38897bb99f8b9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000209999.ckpt",
+      "bytes": 550898933,
+      "sha256": "1a601acc220ec30e11a1f9ac62ed766deb720f1d8dfb8440f9e055b5fff57a3a",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000219999.ckpt",
+      "bytes": 550895797,
+      "sha256": "b65386ccb1361285269153cb0bcb48f3eefefec0282bc3515970464547d52ebc",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000229999.ckpt",
+      "bytes": 550896757,
+      "sha256": "6b8da71d2840186d717c325d0f0bf2a2000d2630ab6214bde50825ed57de5755",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training/R0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000239999.ckpt",
+      "bytes": 550897717,
+      "sha256": "b0a462bf744176d023286ade81c110a459be40d9a33eebe1dd76d64a68c0e6c2",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "latest durable checkpoint",
+        "final 240k checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R0C/training_complete.json",
+      "bytes": 3684,
+      "sha256": "9bb66541b58801aa5be217952674a2b337885997378dd1c843d43d4b4b456dca",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/complete.json",
+      "bytes": 1785,
+      "sha256": "ce17d9f0f0a22559b042679778cf7426a7014c3c2c1661c07b5934e68dce5bae",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/test/step-000209999.json",
+      "bytes": 754720,
+      "sha256": "25950d0d16f90363be28e9ccb658f26d62edddf2f16bb4183cd1e19a30848dcb",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/test/step-000239999.json",
+      "bytes": 754656,
+      "sha256": "3db70c57b2e4992bbdce9cf11a10205a83995177821d00076466347b5b2d11f6",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/test_complete.json",
+      "bytes": 52,
+      "sha256": "f91bddd93ec7d8f0d106ae6fc4c147e28f4b5e2d8068ae122374d08c1775d4bd",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt",
+        "hall final pipeline product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/test_model_tsdf.json",
+      "bytes": 103369,
+      "sha256": "b10f20334958535810bca20dc2757dcafc677058438c980c147b255e7e36a05e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/test_supported_poisson.json",
+      "bytes": 103271,
+      "sha256": "a48287a11632858250a89810ad0967107f42be21d5b64ab08b89b845d44e303d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000029999.json",
+      "bytes": 754159,
+      "sha256": "d32256b12ae79c46b9f11b398e060ab5fe9f576c89edc994eac1e2c602b80af6",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000059999.json",
+      "bytes": 754038,
+      "sha256": "5ee2f835d93ecbfb0beb01d77aaa5bd01d6e3d22917c2eaf4eb84ee18ab125cd",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000089999.json",
+      "bytes": 754050,
+      "sha256": "b8470b66c428f87ff17ff4518a561258a63dbb50e7247a54fcb0b567e4c51e9e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000119999.json",
+      "bytes": 754034,
+      "sha256": "a5539a1507600bf759633eb766faf245fe140ff700899abf0c0412693ffdb367",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000149999.json",
+      "bytes": 754108,
+      "sha256": "cf69487ecf733673f27c9c4d26a591c36c69111c89e649d55587e6d3ea8852c9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000179999.json",
+      "bytes": 754167,
+      "sha256": "1dd61fbdb09c3eef75f3cdde7f900c496ca8cf229623d242d0edb94667fe76e8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000209999.json",
+      "bytes": 754193,
+      "sha256": "f5befbad4bef7847cda4312517e3923e6e3dce482eb319a6e6181e59d211bff9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val/step-000239999.json",
+      "bytes": 754158,
+      "sha256": "6c22cbbd6787d059ed8d95962f401087b042d990b0049385de2149e71d427931",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val_model_tsdf.json",
+      "bytes": 103378,
+      "sha256": "cdda91a618367aa4ce9fbc379e725b98d2820606e208c268dfff2a14de9ff108",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/evaluation/val_supported_poisson.json",
+      "bytes": 103324,
+      "sha256": "d4984abc39404f91c15b1b4cea1852a1b29bd829a11c78d0362ded322cabcfbb",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/media/full.mp4",
+      "bytes": 147053553,
+      "sha256": "6132ade9a262fa4d91dda9515705eabcc5674cc3e78eec830f97f7d16b3ddcd5",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R1 full video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/media/local_geometry.json",
+      "bytes": 13225,
+      "sha256": "c2fbc982266000c046a211c8e2b78e802e11f126ffbf274ac29e3929d18f48fc",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/media/receipt.json",
+      "bytes": 1024,
+      "sha256": "de0502a1da3001dabd624ad05213e869c912205ea0ce66851ad8eda3304e5c4e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/media/summary.mp4",
+      "bytes": 147051498,
+      "sha256": "dd38cc575a72e31f08576ba6e93b0a5a85d4a248b633f4c947a481cdcb8990d0",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R1 summary video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/meshes/export_freeze.json",
+      "bytes": 527,
+      "sha256": "4c855e1976c0fdb4264be2bf68b5ceb7fc14a6555bd708f5d72d97f0c4243fac",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/meshes/model_tsdf.ply",
+      "bytes": 2061331169,
+      "sha256": "e7dee5986d211de5d8b23b1cf046146bf13eb6814076080cc117b3001b2a77ae",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R1 model_tsdf mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/meshes/supported/supported.ply",
+      "bytes": 537740455,
+      "sha256": "00744d1ffb26ecd310df308047d497ea6dcdbf9cf43c1cb6aa63fb910f569baa",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R1 supported_poisson mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/state/checkpoint.json",
+      "bytes": 344,
+      "sha256": "5b170d302a108d1343a3ccc23f216e9c6642937955274da1ab11fb221e3f4d0b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/state/selection.json",
+      "bytes": 3158,
+      "sha256": "9e43de25d71832ccd00eb0c669d422d1a6653da2c56caad84773584dac5529a6",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 860761409,
+      "sha256": "039ca7a8d4eb13d189cdb615bf0eccd0320565e0dbcd51129434208c156ddc25",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 874262209,
+      "sha256": "52bafe48d6996219173430757631c3132e9607e8b8294713a1e7b9ff07997742",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 684863553,
+      "sha256": "dffad7696c0dd518081fbcc1b7c10c447a75b1d01303c1e28954a40f30b41df9",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000039999.ckpt",
+      "bytes": 755168897,
+      "sha256": "f835f90ed33976b22ea9e73c112d5d181a9d64680d79480c594c45fa27e0bb7c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000049999.ckpt",
+      "bytes": 772074113,
+      "sha256": "dbda6b21d291a686e93b0c503bf7b332317b7bd8ba196afed2fe6e0f287b7aa9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000059999.ckpt",
+      "bytes": 578993025,
+      "sha256": "30c6219fd26c71ea880a3b787f1095c9a9dc6e87a6f4fe5c7ed1a4855ede3e69",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000069999.ckpt",
+      "bytes": 626531073,
+      "sha256": "5002235ec41a2666a2fff51f626c2189dd971a43d295d26cb8ba114b0fd9b4eb",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000079999.ckpt",
+      "bytes": 521368449,
+      "sha256": "7c9d202ea22064a360efb9790a398ad8da35934909db476371bacb6a090f81c5",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000089999.ckpt",
+      "bytes": 583230209,
+      "sha256": "118277fbe8f525b34b2337cfb3ce10e463c9433dc452e4e41582d90b93354e82",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000099999.ckpt",
+      "bytes": 596718913,
+      "sha256": "3df19b261148a011171ce923733d553b106894c8a4558fb5bdfbe67a6a3ee2e2",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000109999.ckpt",
+      "bytes": 527145281,
+      "sha256": "62ed88fbc69f02293e1e0d683c621490943aef2f4276052c6ed45f63edd7071d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000119999.ckpt",
+      "bytes": 563182977,
+      "sha256": "bfe0ccd3ef75e5690d01afdfd5e67d1ba99041e190f797239a178c38f272c9e3",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000129999.ckpt",
+      "bytes": 554271413,
+      "sha256": "264c4a73c7f7d33dc7e27ee9f727182f76894b1c1c1cda21773eaa171b980965",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000139999.ckpt",
+      "bytes": 554272437,
+      "sha256": "118a06ffdd060b45e8404fe5c18e11a70b02297ea48ccd67584e9f23f1d60a6d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000149999.ckpt",
+      "bytes": 554273397,
+      "sha256": "bb809f71f6916586dd63370644d484244440add658543b92cd76dc1ab871faa0",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000159999.ckpt",
+      "bytes": 554274357,
+      "sha256": "5bbeddf78e36a709cf05d9077307bed28d1147cad2463fdc9bfa0135b3f79a87",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000169999.ckpt",
+      "bytes": 554275445,
+      "sha256": "b059d66ba118e48bc1cbefc400add330c9a22f588ffba43d16343884b853ceb9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000179999.ckpt",
+      "bytes": 554272117,
+      "sha256": "5273ee31ecd88666f9d9b8e06c407f7132e8c3c8b09525f43551701b913d354e",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000189999.ckpt",
+      "bytes": 554273141,
+      "sha256": "57fd07f11d46b89efa58b3c2fc2730104284b727df051656e7a8886a2e84129b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000199999.ckpt",
+      "bytes": 554274101,
+      "sha256": "648aac03d86078fb445b63a8ee9297a6b7bdce6a28304a1f19727ceb27ec85b9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000209999.ckpt",
+      "bytes": 554275061,
+      "sha256": "a25902a3b2a3b22f45b049d38dad32112f41e595c28c63db2379bb9668ab32a2",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000219999.ckpt",
+      "bytes": 554271925,
+      "sha256": "bffada30af18ba562dd57d6b897d8a19cd7f6828cd215583c6e14e69f89a789d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000229999.ckpt",
+      "bytes": 554272885,
+      "sha256": "e3619978d0d5e58edf3ef66b96f2e2fec01ccbe3c1cbb02299fd7359876d0949",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training/R1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000239999.ckpt",
+      "bytes": 554273845,
+      "sha256": "57ad250512ba8d19ad50c432a0921667823ff7c3af647572931fe2124aaaaeac",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "latest durable checkpoint",
+        "final 240k checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R1/training_complete.json",
+      "bytes": 3681,
+      "sha256": "89f78599f264038e23f5dd88e93bc577488d96a4b14443dfba88199f5420ef43",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/complete.json",
+      "bytes": 1785,
+      "sha256": "993d92fc875c10d2a3b53495c26f03d3668c036eead76da212f60b327087e31f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/test/step-000209999.json",
+      "bytes": 754823,
+      "sha256": "acbf105589804e91e82afb7063b5a0df96a2347df291d2496202fa0d4196c144",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/test/step-000239999.json",
+      "bytes": 754804,
+      "sha256": "e63f4b7b694a6cbb1a5e9c8ae19b27fb36b0ff81dc05c0d4f14635e6bd788431",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/test_complete.json",
+      "bytes": 52,
+      "sha256": "f91bddd93ec7d8f0d106ae6fc4c147e28f4b5e2d8068ae122374d08c1775d4bd",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt",
+        "hall final pipeline product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/test_model_tsdf.json",
+      "bytes": 103398,
+      "sha256": "c6adbbeea74808a08bd081a65f8bd457ff818986427bf711419ffc268aef0a62",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/test_supported_poisson.json",
+      "bytes": 103261,
+      "sha256": "4fb56f273489aa41d5ebe4078a57033e08bdefde724e1956982ce13ca9474ab8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000029999.json",
+      "bytes": 754100,
+      "sha256": "c63f9afd83b83e5b483c614f81eeb1780702a291325819806347f551c5b12419",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000059999.json",
+      "bytes": 754130,
+      "sha256": "dc8707e42984f9765cfa43a558ceb24ccd3c71ffff83c0bbec575607981e1c6a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000089999.json",
+      "bytes": 754073,
+      "sha256": "afc4eb2caf5bc02845f3c3cd7f796f0e3e1699e1bd1726292e21cf16cdcc186d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000119999.json",
+      "bytes": 753947,
+      "sha256": "75c08b1e86f9872e641a71b1bc14355f8faeb628efea75ca1bee700f35b104f9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000149999.json",
+      "bytes": 754014,
+      "sha256": "79ef526528701317a7ea7b62b4a3948582cd9652bfe6a9c4ff0182bbf08ad109",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000179999.json",
+      "bytes": 754118,
+      "sha256": "21ec35b7c6ac1907d21f144051b0cf54606a74d7f7fd33b2497038e57fa34e20",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000209999.json",
+      "bytes": 754021,
+      "sha256": "ca64a520cd958c9e1e8cdba7aff1fc12bc4c376415df5a1b9d8d8dd515f285cc",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val/step-000239999.json",
+      "bytes": 754131,
+      "sha256": "78115d70ce990fb3069d2c08c6235a516a4978b45c6cd1504cc5ca36442d735a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val_model_tsdf.json",
+      "bytes": 103404,
+      "sha256": "5ce52b7e17a068b92e61826fd76cf24ccb16a623214c4902f6f567616266edbf",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/evaluation/val_supported_poisson.json",
+      "bytes": 103309,
+      "sha256": "fb6bc03d55b0ab1230349390ce89583e8d64edd23e406764eeac95839755d6ac",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/media/full.mp4",
+      "bytes": 146962309,
+      "sha256": "a004da4516f96934c7a1b65c478d7af2bf6e6f0fb4c9f339828d6373af8ef8a2",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R2 full video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/media/local_geometry.json",
+      "bytes": 13224,
+      "sha256": "1a297b21d2d266c9b1cab17d8285064a0bcbdba0689d686494a4b6c4cbf24134",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/media/receipt.json",
+      "bytes": 1024,
+      "sha256": "2e9b10d99854e6e5377edb3bf988ee0eccee09700c1b439dc17379f5946caa60",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/media/summary.mp4",
+      "bytes": 146969998,
+      "sha256": "b42d6ce872bd6d841cd5ed4e15daed40538f784d23865573fafa81a191caa2ee",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R2 summary video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/meshes/export_freeze.json",
+      "bytes": 527,
+      "sha256": "97d2d58b8ae962bad4c3cda96fce86142f63b6b0d178e5c34303ffa42a5a283c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/meshes/model_tsdf.ply",
+      "bytes": 2020054614,
+      "sha256": "659c72568ccbb4a4246692b6754dc92d7b2e808a1407c0f7f3f1b7c2bd70de47",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R2 model_tsdf mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/meshes/supported/supported.ply",
+      "bytes": 533249520,
+      "sha256": "d21e55456fa9af8707f97eabb1b26f4ddbb0ac94197025b333453a9636c08aab",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R2 supported_poisson mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/state/checkpoint.json",
+      "bytes": 344,
+      "sha256": "a411c6beff7f149b179444be43ed5cb03e355fdf571fa28097ccb62abbfe645e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/state/selection.json",
+      "bytes": 3156,
+      "sha256": "2583a1699458a25b6771322e495b3f4092e7b0be7a3319b029875734ca2b9680",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 861930817,
+      "sha256": "b1c08d50b8f0848aa677cd846bece97978456e62707254d39724c5649557c904",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 875922753,
+      "sha256": "973c715da4af6bf72988c7ad76f995970022413dccf346efa4f67e4515e605e8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 687320961,
+      "sha256": "fff1802edab362b6e8344929728862289cbef4c1ad35ccf11b9efabfc0c2f479",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000039999.ckpt",
+      "bytes": 757604993,
+      "sha256": "e2849efd632fb6e4ccc3056737e8aa70fc4245d788528a52dd6c5b3e0b2560bd",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000049999.ckpt",
+      "bytes": 774637441,
+      "sha256": "9e69dfed4434c452a5d3763b3009f5ec502a4a222c6867c332de45d35ac5902c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000059999.ckpt",
+      "bytes": 579242497,
+      "sha256": "f885bb73480735f8d3cd8991adedb0f8b11999488f3c9aa237e5812cf4ef05ab",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000069999.ckpt",
+      "bytes": 626964993,
+      "sha256": "44624c5ed120d25ddcebe2e0f16c94d94723533c554d9ecba1b05e8ad288e053",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000079999.ckpt",
+      "bytes": 522130945,
+      "sha256": "c9acac6c54c3685c7b333f981fea856f59d9aade180f753a67ded7d296dac31b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000089999.ckpt",
+      "bytes": 584781057,
+      "sha256": "a44eb8dfa5b84c25432994771ad6f46816145b844cd7f7a8461fd645879bc176",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000099999.ckpt",
+      "bytes": 597716737,
+      "sha256": "c13db536ed08893f2c06d42e1b2e643955911aa8076ba7ace432bebc23a50126",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000109999.ckpt",
+      "bytes": 528891585,
+      "sha256": "f143a366e5843653504ee1f6e5f931f499353a41f2fe03daca3e2ec29c4641db",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000119999.ckpt",
+      "bytes": 564813889,
+      "sha256": "f39d0dfb321751c49089d043fe815fc6f0c79ed6947c450f7d09aebdaf903036",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000129999.ckpt",
+      "bytes": 555875637,
+      "sha256": "4958c43882ac6282619fa4d3c5e99e47f19462962e75c06c37dd33ef82aefd70",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000139999.ckpt",
+      "bytes": 555876661,
+      "sha256": "dd2e0c4b34ab155a6944a088b137e5534972d0e7cfa4f28f32809c0f673d9d10",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000149999.ckpt",
+      "bytes": 555877621,
+      "sha256": "5a1156bbd5a6a3d388f9811bbfd676dcb86b5a0604fd48c5566030be084bb778",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000159999.ckpt",
+      "bytes": 555878581,
+      "sha256": "ff866309e5658a0944f93380233447b72c79286f8ef5bfe60bb144adb1b29d71",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000169999.ckpt",
+      "bytes": 555879669,
+      "sha256": "4d7dc857aa1073708ad118ca45faf667dcc711db10a3e2bc93ba5c7c110d98f8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000179999.ckpt",
+      "bytes": 555876341,
+      "sha256": "4d1f2b1698847661aeaae569fb9b8aa159ea5a50295d514042f8bb7759a5468c",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000189999.ckpt",
+      "bytes": 555877365,
+      "sha256": "cfc4618ced372ceb8e83a23937f59399c4e0bc89a5fbe96433285a062492a397",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000199999.ckpt",
+      "bytes": 555878325,
+      "sha256": "762c1c79a31f520bf2213e5352ea5eab20b9e89adf7c84e2fb8d377020d15c7f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000209999.ckpt",
+      "bytes": 555879285,
+      "sha256": "2891d7d1cda56121385d7349e9af24ad32a049a27144e7e51358a05be1c41840",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000219999.ckpt",
+      "bytes": 555876149,
+      "sha256": "54a643f03084053203186a57f46199baae73ffe9d9e8c6716994e99d16bce5ba",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000229999.ckpt",
+      "bytes": 555877109,
+      "sha256": "f473508a67e96e93ab2d1a23c09d9cf6eacc897b170caa85c71cbdbb17646ecc",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training/R2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000239999.ckpt",
+      "bytes": 555878069,
+      "sha256": "ead8948fef798cc509a0fd176e930485aacf82257ac981aad850e7e543b8f369",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "latest durable checkpoint",
+        "final 240k checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R2/training_complete.json",
+      "bytes": 3679,
+      "sha256": "4b52f2f950cde373c314b8465893259f3e3ec0a344879adb47344c6bf7c63f32",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/complete.json",
+      "bytes": 1785,
+      "sha256": "6b58685b8f0cea8fa03d10b78c12ded29df8711f89b8884541c97f90659d9483",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/test/step-000239999.json",
+      "bytes": 754964,
+      "sha256": "476e76e45badbb98e5525d9fa4887995e2db78ff9571549bb54385a3b6ebcf9c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/test_complete.json",
+      "bytes": 44,
+      "sha256": "29a52eea8083420d97ccee9c4df8a9a192662829d5082305e0461405fd075a5d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt",
+        "hall final pipeline product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/test_model_tsdf.json",
+      "bytes": 103387,
+      "sha256": "2542f697ef98ac43872b478b4d8b5b16893a571564ad9b314a345136d1b7beb3",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/test_supported_poisson.json",
+      "bytes": 103303,
+      "sha256": "4106f74f8913815d470ea373a22f1df5f64644a36e64e63130c16cee14d2eb56",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000029999.json",
+      "bytes": 754322,
+      "sha256": "8d69363ee61267148b7653355b94feecad1a25ac9cfecee4cd9c7db37b452dda",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000059999.json",
+      "bytes": 754348,
+      "sha256": "87c59e869ceb4ebf5e05ee0bfe9874e0543b161038d494a98f565ba9be59d6d0",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000089999.json",
+      "bytes": 754227,
+      "sha256": "fc4a7427b0774ade0d87e1eb1275dd664973dad2e9c329c1bc4b674eab28f768",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000119999.json",
+      "bytes": 754273,
+      "sha256": "9bcdf0312c497b4deb0ecd97ae605254ad10881aa6cce9b24de5bb76651a67db",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000149999.json",
+      "bytes": 754389,
+      "sha256": "df735ffc5913261e21e980ee66c141ff1e1873553b0f30678874c9491bc4800a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000179999.json",
+      "bytes": 754543,
+      "sha256": "9bf86902088c40df84da803ce3ccf9df12ec3b135bda25a1e9c55ac6b19c18c2",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000209999.json",
+      "bytes": 754441,
+      "sha256": "385b8de0a871b00597c7ab8a0cdb22392ddb178ba07faae649612d8917bafd3b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val/step-000239999.json",
+      "bytes": 754401,
+      "sha256": "85d306d1223c12ce8df0c610fbd786e18d7bd3aebfcc72b65a6680ae61fbc2c0",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val_model_tsdf.json",
+      "bytes": 103381,
+      "sha256": "b3b599a995d1757e2b70886b39b4e7227575701b00e13e9baa749fe2ea0188d6",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/evaluation/val_supported_poisson.json",
+      "bytes": 103298,
+      "sha256": "290e85dd44e568ef065553c7ba2c31c68c4450b175b3ae59a5870271392b567a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/media/full.mp4",
+      "bytes": 147419353,
+      "sha256": "45071a8564410a1627e143c97ec9376f66a983a53baa2b9e46480cb0e458fa42",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R3 full video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/media/local_geometry.json",
+      "bytes": 13226,
+      "sha256": "1d26f83a59f78db7bd7318403176ab8a2716ff975ccdf3dd71d7bebe6ccb0039",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/media/receipt.json",
+      "bytes": 1024,
+      "sha256": "16eabc6f0aca803315f0008905cc7c0b8d4ec8feb5f5241a758f957f4609cd71",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/media/summary.mp4",
+      "bytes": 147412667,
+      "sha256": "38ec0e1c7fadebca7e5b108ffaa60dc94f68f2314d17ed9852d0e24fb9533b7d",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R3 summary video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/meshes/export_freeze.json",
+      "bytes": 527,
+      "sha256": "50819a61cd8b3a3776f983256b10f32a80418b2cf624d33fb1f495bda689a8c3",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/meshes/model_tsdf.ply",
+      "bytes": 2149713851,
+      "sha256": "6c9d69f3bc8549a73a51ac8c4c351da902dc8f17dbd5dc62966cb8d98efd41a9",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R3 model_tsdf mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/meshes/supported/supported.ply",
+      "bytes": 550812020,
+      "sha256": "d2c2726238a3350f846347e308940929fab288f3f387292ab2459acaed7b14ad",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R3 supported_poisson mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/state/checkpoint.json",
+      "bytes": 344,
+      "sha256": "6765729cd2360b5a9e43a7cb244ca6adeac4ad51e223d3df369fa024477db79c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/state/selection.json",
+      "bytes": 3164,
+      "sha256": "70820ea71d48ccf14a47bb1075db0d3bea88c625394a96a13554a268fb216c2c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 869870209,
+      "sha256": "de1f280b48a51b75695fe095c8732e6b2e3b481c47cac974c7650cb0723fa0c4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 882685441,
+      "sha256": "56daedfe96a12a41fed375ad4cc3ed059e35d8e72d5fb51ff41f4df7e30689f4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 684985985,
+      "sha256": "ddb44cd924201b4095aaeaff197855474ba26a4638f89d7893b0a4f3c4d667fe",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000039999.ckpt",
+      "bytes": 757090241,
+      "sha256": "6594c9d1c7acd8f32b803d777403b027c84e727f8a3892d1547137be1c92db9d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000049999.ckpt",
+      "bytes": 774671809,
+      "sha256": "5db469bf56098fe7b80f9e36d57bb5f924e156b1a4e8f460d0e666d90226609d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000059999.ckpt",
+      "bytes": 576739457,
+      "sha256": "3ff65dc637c48f55ecff16b8569eb822397d36878c63747369687b255b20f97b",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000069999.ckpt",
+      "bytes": 626454529,
+      "sha256": "58d64f33c7c4dc25743d63fc3905316cb6b2c1cd1d69738ac8e82f6d49d19d1a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000079999.ckpt",
+      "bytes": 521429185,
+      "sha256": "8a4cadbdec23232891f56335eb6d5bf86e00efed99ed7c1957f9841ef08754cc",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000089999.ckpt",
+      "bytes": 584449025,
+      "sha256": "d73727ac82a3071b52aac1bb82cd6b39990bc7c7b2ff77427b8c59672c8a5561",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000099999.ckpt",
+      "bytes": 598071041,
+      "sha256": "a0f11af016c5cea59b59280ae106cc1bd638ee3a147f5ec5a206f39f748c324d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000109999.ckpt",
+      "bytes": 526196033,
+      "sha256": "87ce01457aa2617223e85556c23d6b5ce7499355575a046cb7d71c7ea09b1a3a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000119999.ckpt",
+      "bytes": 564627073,
+      "sha256": "20a5d99af58f8427ba1f2000d2e2bb478e87e0edd3f54deefd99c5801a7467ca",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000129999.ckpt",
+      "bytes": 555691893,
+      "sha256": "78e57d97caba10080a19a4b4a5716f224df90070995d15800ddaf571f3ffa018",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000139999.ckpt",
+      "bytes": 555692917,
+      "sha256": "7a87abc77c8338c1d45fe0a5e90e14dff250b1908af39ffc588b2791465cec97",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000149999.ckpt",
+      "bytes": 555693877,
+      "sha256": "e4045bb78afac99745007bbdb0a46d7ab308b32171c7e2f90ed7dd55a26850b5",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000159999.ckpt",
+      "bytes": 555694837,
+      "sha256": "f62c70cd8b838142e50dea8cb5563cc3aea567a138ab4e9a0e167bb2f80e63da",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000169999.ckpt",
+      "bytes": 555695925,
+      "sha256": "4c3c456040ce11c4d8cb15e76a7725f4445dfec32530c2dc81bdf11994b5bdc8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000179999.ckpt",
+      "bytes": 555692597,
+      "sha256": "755ae8bbe8b9791533c7b90adb33a72f11c79d965e6d8fc82da760526be810f2",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000189999.ckpt",
+      "bytes": 555693621,
+      "sha256": "19567ae0762356ed916b721dd86124e30eb58c81f7ffb054d1ebdc5520d95f34",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000199999.ckpt",
+      "bytes": 555694581,
+      "sha256": "6c658c7ef970acfecf5cb89dc63cb956aef7e3e3b6e63ebd4744fe395a81be75",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000209999.ckpt",
+      "bytes": 555695541,
+      "sha256": "c8a3c0514a472f9d87ba0dd4d080e6e1abc6c68e3595e514308e4780b05d75b0",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000219999.ckpt",
+      "bytes": 555692405,
+      "sha256": "a55f7160651fb48f25df2875d01767186fe6e7719d9372ba7ef60234ecaa58e4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000229999.ckpt",
+      "bytes": 555693365,
+      "sha256": "08947492df540fbdae6818f27407fc99b6b4ad6f8ec9d4531491967e549d53d0",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training/R3/dn-splatter/interactive-world-v1/nerfstudio_models/step-000239999.ckpt",
+      "bytes": 555694325,
+      "sha256": "e039b0bd13553ba3451c2b07b4ba29717e8da57cf7a05df16af202d280b8b72c",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "latest durable checkpoint",
+        "final 240k checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R3/training_complete.json",
+      "bytes": 3687,
+      "sha256": "9c0d363fe2b04a13b0322fca5830b9e313e2d99039814623482dc1871b4ba341",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/complete.json",
+      "bytes": 1785,
+      "sha256": "62d7c00b0b640a07b6cc9cc7143493b45c7f406059a4181de294eaf6e7192a52",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/test/step-000239999.json",
+      "bytes": 755165,
+      "sha256": "e76d9fc945ca850443c4501dcaacd86272482614105f61a7950f6d2279acc973",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/test_complete.json",
+      "bytes": 44,
+      "sha256": "29a52eea8083420d97ccee9c4df8a9a192662829d5082305e0461405fd075a5d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt",
+        "hall final pipeline product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/test_model_tsdf.json",
+      "bytes": 103369,
+      "sha256": "6e4cf544a060d3ade26b7faeb152cc5c0bcc69bc02ebe688e9b9d113b62c74b5",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/test_supported_poisson.json",
+      "bytes": 103268,
+      "sha256": "4ab26b144a7a5ca9ecfc88bb09ea30bb09d12d1ec2ca38d86d254fc3b90b7fb2",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000029999.json",
+      "bytes": 754323,
+      "sha256": "bf7b193444b07de77ed611df450daa4d57120504181928eac0f31646a1f7225f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000059999.json",
+      "bytes": 754257,
+      "sha256": "db44473d35c2f4890f0073c3013608126036f3d088d9fdba9c67e9fcceb642d9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000089999.json",
+      "bytes": 754418,
+      "sha256": "b58b1794a00bc9eb071067c1bb2ed90414fca2acb0e0f630894ca370d9fe8371",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000119999.json",
+      "bytes": 754217,
+      "sha256": "e14123f49d4dc44530b9ac12523126a8ef3fc73049795b17cdaedd3e0c5670f4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000149999.json",
+      "bytes": 754427,
+      "sha256": "bd7276cd85e058eccdff4c606f5ce59f62c38e142c2e537974ce035110481cf8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000179999.json",
+      "bytes": 754499,
+      "sha256": "2a46a7e21d944d92a29be65bf384764a2fa0241525690f146bbb93084f8ff39a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000209999.json",
+      "bytes": 754445,
+      "sha256": "ea2ed756b322604efe15dddbd34a94b50146b5f37e57ead68dd7076017b410a2",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val/step-000239999.json",
+      "bytes": 754445,
+      "sha256": "42432c2754448ff55346e59bf02415cc49a7b2f2beceade2b80e2e31139b4ee9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val_model_tsdf.json",
+      "bytes": 103332,
+      "sha256": "f114cb6ffe4dccc207eb3fab05f5ca99e1bf0a9e4ba3c33b3c0fc0a363320b16",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/evaluation/val_supported_poisson.json",
+      "bytes": 103303,
+      "sha256": "c178ed62f5fa259032f5e1d5b102262b14b1ce1b55dddf2f8690227f55f7ed6e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/media/full.mp4",
+      "bytes": 147488592,
+      "sha256": "15f3e7a4019a2dd91eddc4d50f9f786fac39e6c6cea70df6c28c4d85017305dd",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R4 full video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/media/local_geometry.json",
+      "bytes": 13226,
+      "sha256": "5f5f7312cb454fc75d8f3a7d3034b86fb3fcaa594bb46cd6bf4d89ccc0c53286",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/media/receipt.json",
+      "bytes": 1025,
+      "sha256": "eb0269e50652b9dcd7dd49062efdcef66ffa05145452208571c03ef49337525f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/media/summary.mp4",
+      "bytes": 147442870,
+      "sha256": "a4f3dbf41b60a964d492ea4a8928340cf66e7092e5ef272f87b6af2f6e09f0ce",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R4 summary video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/meshes/export_freeze.json",
+      "bytes": 527,
+      "sha256": "6a678e2227def604ffa9e961468e301edba944088fb3df4dd347564afee94550",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/meshes/model_tsdf.ply",
+      "bytes": 2176764469,
+      "sha256": "a01a6c60b42af94642c896e620a37afb8dca25f2e5c41cec05d5fdca70226681",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R4 model_tsdf mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/meshes/supported/supported.ply",
+      "bytes": 539766579,
+      "sha256": "475ef114a1cedc9e10ecd9fe81f3e9b7a52e4606e12695f771cc2dec20b46ae0",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R4 supported_poisson mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/state/checkpoint.json",
+      "bytes": 344,
+      "sha256": "ae5e832f4603626628a7e4328be2d72d48bb682dd14fb59f0b2a86baf26d4183",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/state/selection.json",
+      "bytes": 3162,
+      "sha256": "8aad896ef374de3262a3057da3464e5f8d952d121a8576f0e657239938af7c55",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 885508297,
+      "sha256": "de09571ad822fbd9b8d6ac00f1e6503fc7c64159198aeb52b11113291a037bbb",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 903563465,
+      "sha256": "487e70e73745e8ed6b89c86a7f1146f12c5df45f1556f0b938c34146bc9da1b1",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 705014985,
+      "sha256": "c1483c0a673852488307d13dc75b09a21beaf9df0ba00f59b9c13609051bd10d",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000039999.ckpt",
+      "bytes": 786221065,
+      "sha256": "85863e1e96071e8f4d17b5b25704f3141c0d6059bf4805cb46b6d7218762480b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000049999.ckpt",
+      "bytes": 809359177,
+      "sha256": "ebc8b8ffaa5f2ea5d90398abe7b6759b81f922ade977d3b6d372c6d37ad448af",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000059999.ckpt",
+      "bytes": 608441417,
+      "sha256": "fbbd855cd6f20b8f03707bd00b75065f30c4a493c7db044ef8f1b7f3f4bc8bd4",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000069999.ckpt",
+      "bytes": 665138185,
+      "sha256": "82c029736b8f65275dfba7bd35b89ed24f0d8603b975922b74c6b0b6b8eb1b65",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000079999.ckpt",
+      "bytes": 553964489,
+      "sha256": "74b2e564761049eeffd7ba04182daa4ec95d931f3f98eb6eb6a11e22ecc2737c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000089999.ckpt",
+      "bytes": 625744137,
+      "sha256": "22fb3da131f85a19ee9abd52a0ba515dbe50204d82e564c3feab046f0b359035",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000099999.ckpt",
+      "bytes": 641927049,
+      "sha256": "e99fba36e47c438adce7c8e8708daf8b4b016a4a1db96717c21a0b7af2060e82",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000109999.ckpt",
+      "bytes": 566582857,
+      "sha256": "7d1b97fa57922081417d956d5001b2ef63d63f97c5b9f5ebb09058fa163169a8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000119999.ckpt",
+      "bytes": 608933833,
+      "sha256": "fdcee7a401978c732207c7e7e10c5abe8e9fc82de9c4374a35d8540a61f6ea9c",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000129999.ckpt",
+      "bytes": 586877109,
+      "sha256": "5110695619687a1afac471efc261977fa4ccadde0da6397f945a51e94db7bae8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000139999.ckpt",
+      "bytes": 586878133,
+      "sha256": "7e1fabb4c1bdb906c118309b74224d5f87226919a9e47820585ea197b20c814e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000149999.ckpt",
+      "bytes": 586879093,
+      "sha256": "86a12822bbc32d894117a9dcfd203c9ad29ac5ca8b35f6cae8fa10138d19ec76",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000159999.ckpt",
+      "bytes": 586880053,
+      "sha256": "ca7ecd2eeae786c09e5dc018eae3fa1c430355f169dc79ed5cb80d06f5ee8b79",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000169999.ckpt",
+      "bytes": 586881141,
+      "sha256": "280eb3be24b838f8421c2a00ff03bb02ccca517cab6ba4cbab1cc4caaa7c0d4c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000179999.ckpt",
+      "bytes": 586877813,
+      "sha256": "18a865ff0727e8b02bffe9ace00396fb98c37f37ad429ac0efd35efdd7d6bb18",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000189999.ckpt",
+      "bytes": 586878837,
+      "sha256": "b93f50cbe4f4fdf8c24813a70e40bfcacbf9b5aa62dbe2e9c227b1d37ea6cc49",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000199999.ckpt",
+      "bytes": 586879797,
+      "sha256": "9f45cc8303132ca059e01a23bf0fe89948855073ac41a607b4537fe51940bf7d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000209999.ckpt",
+      "bytes": 586880757,
+      "sha256": "441f84d37d0f196c61b5c3bc8b7d5657aae7b1c71fdc80f5bf1ac588f803ed5a",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000219999.ckpt",
+      "bytes": 586877621,
+      "sha256": "6e9122497143bc216513e3109e23c18ccc4883f7f6e9cbaaff1513a8e5aeec31",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000229999.ckpt",
+      "bytes": 586878581,
+      "sha256": "7b0d99e615e9e76d666c05f515824658133e7205aa9e42b368192ac2859ae244",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training/R4/dn-splatter/interactive-world-v1/nerfstudio_models/step-000239999.ckpt",
+      "bytes": 586879541,
+      "sha256": "b6fe47e590106809c50a1d988d8862869f12e079d81f80d1b4fb003c86d8dfb0",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "latest durable checkpoint",
+        "final 240k checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R4/training_complete.json",
+      "bytes": 3685,
+      "sha256": "3a1222f1d540454a88627dfcd07a3aaa68db1e8f5475781be80f29cc9965759d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/complete.json",
+      "bytes": 1785,
+      "sha256": "3a3c3b8246f543d05a5ab7b3470d829d57d5cfa6eaf5f0c611e8ca8f68baa57f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/test/step-000239999.json",
+      "bytes": 755060,
+      "sha256": "f05b07acdf6097e16023a3971fe5abfe660970b2287c96a171101ed2ad66dd2f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/test_complete.json",
+      "bytes": 44,
+      "sha256": "29a52eea8083420d97ccee9c4df8a9a192662829d5082305e0461405fd075a5d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt",
+        "hall final pipeline product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/test_model_tsdf.json",
+      "bytes": 103352,
+      "sha256": "ab074ff58c204111cd9ddcc41ca1b2f28c5649b4cc36c81350b2848e3835b4ea",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/test_supported_poisson.json",
+      "bytes": 103292,
+      "sha256": "15ed7a268ba49c0987eead9fb1a5d95a69070026ca3ae3433984d7478a9d540a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000029999.json",
+      "bytes": 754339,
+      "sha256": "b8c11bda59d2957dcb65f68b9b4074593a341037e68558dc141d26a4fba031d4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000059999.json",
+      "bytes": 754430,
+      "sha256": "e28c397f5b8c00f859d29fb63b0f91bb1c18bd7e160b640de8d72bbed02b947b",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000089999.json",
+      "bytes": 754270,
+      "sha256": "6c2e74eae119f8c61c851dc0ab49604112ad51ef2007c94c4bad24e6eca17a5f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000119999.json",
+      "bytes": 754292,
+      "sha256": "199ebd31dfb8dd67089825284dfeff6b1c37cda0850d7cc433ca361ee03a8d53",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000149999.json",
+      "bytes": 754419,
+      "sha256": "e898651f1e674dd437d4341c7d4fe259690cc38db8d37ec051a4b46e9ca7d186",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000179999.json",
+      "bytes": 754382,
+      "sha256": "739e80f07c05c8825d5421e6fb213285bcd9427831de379ecc598a10155f70d2",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000209999.json",
+      "bytes": 754550,
+      "sha256": "95dc56cc4b9f84e494c7fff0acd9864c8508d736919856e5010e9dd6a5b4158a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val/step-000239999.json",
+      "bytes": 754422,
+      "sha256": "3c59293e5c1d3bd03114fa7b67c6c153432288f8ed385c1fe475816a49c635da",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val_model_tsdf.json",
+      "bytes": 103390,
+      "sha256": "6f7a19d078ff4d57f6f2224f17ff893b7c05994956ecbd366e2504d436c1b0b2",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/evaluation/val_supported_poisson.json",
+      "bytes": 103303,
+      "sha256": "7d063f44f1d1d32f146e88fa07d1cbd93763357f8a81027f28a3ffd4604661fb",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/media/full.mp4",
+      "bytes": 147296864,
+      "sha256": "76310ca706da71dfe8c3e772c226d3977959d334925273849437c40b3cf182da",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R5 full video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/media/local_geometry.json",
+      "bytes": 13225,
+      "sha256": "597e2358f38b87b338a651e4546ba735c6d2d3a248170a9dfc95a3ed614c3261",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/media/receipt.json",
+      "bytes": 1024,
+      "sha256": "a99083c926e46a0078b872b520a9ce6877e1efcc9776c64fbcfb7d615d8ea931",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/media/summary.mp4",
+      "bytes": 147264386,
+      "sha256": "50c336d9696da93a8c263f8b7d4b11d483e66665a11176df179e74b3f98d8bce",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R5 summary video"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/meshes/export_freeze.json",
+      "bytes": 527,
+      "sha256": "3996bc5a1a69d52bfc990c9bbeddc2bdbd8a46b4536d75aa2c5dbb6f1fe4824c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "hall final pipeline product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/meshes/model_tsdf.ply",
+      "bytes": 2163761080,
+      "sha256": "184b234c88068ad5c208cdcdf2db0579ba74c591947375c70e513c57346bcd40",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R5 model_tsdf mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/meshes/supported/supported.ply",
+      "bytes": 549163436,
+      "sha256": "cd7c6cfdc0552c99a7244e1378c1647512556bd7a128c9bf8c8ae49164c298d8",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "R5 supported_poisson mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/state/checkpoint.json",
+      "bytes": 344,
+      "sha256": "1a10ffd16fa7a560850129f37afe229ed8d4220346a83607156b0b47570f31a9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/state/selection.json",
+      "bytes": 3163,
+      "sha256": "cc92efa34eebb02778231782a8fcf5a3d68f633d0594b6c02bb48aa8b47ab0c3",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 897874881,
+      "sha256": "6b119960ac963af389459b6dac0490b08b82dfb396341132765105d11d0c30d8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 905221697,
+      "sha256": "a9336f54743ec644eb6031a7f2e50793f37f37de098f35e871131b982aef32c9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 708988673,
+      "sha256": "a3f923b9d4040d0557e261ca8e12ed376adec7fec24c717e25c9b09674f5022a",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000039999.ckpt",
+      "bytes": 777077889,
+      "sha256": "8898e4f02758d84ef74c4c6763ad7d7fa6bc991ce4441c5ae4f3b5844d675cff",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000049999.ckpt",
+      "bytes": 793118977,
+      "sha256": "38fd391285461fb5fd2bf92f96253d95aa420555389bafd858ef575b05d19143",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000059999.ckpt",
+      "bytes": 589951873,
+      "sha256": "768837d60e921e1f9f58fbadb7eab65b68b81af8ade1fae9069a1c10c227b19d",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000069999.ckpt",
+      "bytes": 638093249,
+      "sha256": "54bf4175dfba6dab33f6ade4aebe0146f3c87c333ef1869e13e8eadd8de3adac",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000079999.ckpt",
+      "bytes": 529300353,
+      "sha256": "616904ff2facf9cd80c353523ec341670bfe01f32556de789de6623a4ec43b1a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000089999.ckpt",
+      "bytes": 592681153,
+      "sha256": "4dd9dfe045f7ee3a46016895ecafc7ddd8b657a5833318f1038720f2d50d4641",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000099999.ckpt",
+      "bytes": 605974913,
+      "sha256": "21bc8b089e372c2b85b5028418908cc48ad2e307307de70a871f4f64c052e8df",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000109999.ckpt",
+      "bytes": 533206657,
+      "sha256": "382e60bdf5448c37fda2085620ebd7e4cbf545a4eeafc3da6ea4b45776cfbb48",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000119999.ckpt",
+      "bytes": 570630977,
+      "sha256": "0d268ab7ebf4eab7cd8d2275171f16d85adfcaba4294bb8ca001a4a10b6618ca",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000129999.ckpt",
+      "bytes": 561597365,
+      "sha256": "223e36eb93cbbb1f340d75b211da9e67d1c507978976fec04a4197243484a60d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000139999.ckpt",
+      "bytes": 561598325,
+      "sha256": "598458ae8fce4c7a19892dd79dacdbe4e597bfeefaa9b8b4e7613be894effa41",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000149999.ckpt",
+      "bytes": 561599285,
+      "sha256": "6369b3fc46eb55859be3a33d9e6f0c5415d7d5774f0977b13108fdac9a01f444",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000159999.ckpt",
+      "bytes": 561600245,
+      "sha256": "9751fa71148afb55a5dc545623cb4be8e3bb6e8575b536ac7bdd1331a6e41d33",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000169999.ckpt",
+      "bytes": 561601333,
+      "sha256": "63e8303d84bd108d65a8b7fcf932f919883aaabd5a31088912b91bb9aba58fa0",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000179999.ckpt",
+      "bytes": 561598069,
+      "sha256": "f83b3e1c47a483f36708d705b0662a764150973ba5f1162f9a8769753a026ac4",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000189999.ckpt",
+      "bytes": 561599029,
+      "sha256": "69ed3bd0e74b2ee3e865176abe5f195df7760d8e3ce996b22433dd86cc7a63ba",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000199999.ckpt",
+      "bytes": 561599989,
+      "sha256": "1aef1836b4bc4a6a3354419b60c4f8dfb39adcfdab0d973c3b0ddb65c34f7932",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000209999.ckpt",
+      "bytes": 561601013,
+      "sha256": "c4fc49737a5fe0b43cfaff7ec5379cbe5d2b2612758ed725b17585750ced8eb5",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000219999.ckpt",
+      "bytes": 561597813,
+      "sha256": "7f2dddc5faf11c543d9204cf609b53d992f3aeca14160c704d82f9a77e6cdbfe",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000229999.ckpt",
+      "bytes": 561598837,
+      "sha256": "300d1a8860f34329ba72d2021705112b9b704d4a8921a71da23370742db4cb0a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training/R5/dn-splatter/interactive-world-v1/nerfstudio_models/step-000239999.ckpt",
+      "bytes": 561599733,
+      "sha256": "53c19d9515b6e010c62a3598c0dfb006a0158ebf65ec141cf9bf5fdfa9420b4f",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "validation/development-test checkpoint",
+        "latest durable checkpoint",
+        "final 240k checkpoint",
+        "10k recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/c_dn/R5/training_complete.json",
+      "bytes": 3686,
+      "sha256": "d3f6d18686ef5e1f6b7542bbeee76cd7860d68ae2271c095d4162d64bd4cd085",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/d_world/hall_sensor/attempt-2/functional.json",
+      "bytes": 568,
+      "sha256": "0b995434c931a6ca69ed5561fada78e8c9539465576481132fd6f1125d4186e4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/d_world/memory/results.json",
+      "bytes": 1538,
+      "sha256": "a13b02b2ba34a70b316d12e94d7cbc4c2c2f9243a25ff766527d1b7c38345799",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/d_world/static_hall/frames.jsonl",
+      "bytes": 1090434,
+      "sha256": "8086847ff834be866fa17dd79a9038b6194f25040c015b1f714eda2bcfc09f00",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "full static memory event trace"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/d_world/static_hall/results.json",
+      "bytes": 5496,
+      "sha256": "844befa4593b3f3f078015014553a3ed7cb0ba1d21fef36623dd4485fb409966",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/generated/initial_states_actions.npz",
+      "bytes": 568477,
+      "sha256": "25df72f3c76ec6ad0189114fca34b04c96e0e66df5b578b93e26e22acce3d394",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "generated data bank"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/generated/manifest.json",
+      "bytes": 1163526,
+      "sha256": "6f244e3124afc709755c7ea2834c265c94afa51a8ae804c126cc55a8e7e0fdc8",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "generated data manifest",
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/media/heldout_60s.mp4",
+      "bytes": 2740320,
+      "sha256": "71e5d101bbfb6899052c3590d7192402e32c40b29b77eb185bee205765e6ff3e",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "real replay media preview"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/media/manifest.json",
+      "bytes": 16493,
+      "sha256": "a983fb47392122a781e85474b15bccc051911a18d6f5d96257a07b2252c9c38e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "real replay media manifest",
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/phystwin/results_summary.json",
+      "bytes": 6304,
+      "sha256": "85f18dc8a65c6e34f6b28bcf14f37aa6f9285e6317132086919991327f24e110",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/phystwin/single_push_rope_1/G-LingBot_metrics.json",
+      "bytes": 6783,
+      "sha256": "7101a0b9e6748c2ae392c026ee15d25cf9ad1690f663c7ed7004a2347009a63d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "single_push_rope_1 G-LingBot"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/phystwin/single_push_rope_1/G-NN_metrics.json",
+      "bytes": 6769,
+      "sha256": "d5ad3d70bf1f6b6fb4fef338c9c40468cd0383c677496744bd5ce6bf8f440e4a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "single_push_rope_1 G-NN"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/phystwin/single_push_rope_1/G-Q1_metrics.json",
+      "bytes": 6768,
+      "sha256": "44301d9ee83d2a7d2eb1cdee83544e286bbb971501e097020537ab87751b6131",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "single_push_rope_1 G-Q1"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/phystwin/single_push_rope_4/G-LingBot_metrics.json",
+      "bytes": 6742,
+      "sha256": "1cab75823d31704ce9982a4822df7082e0741fc40cbc958e1dbf9a724b6a6b47",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "single_push_rope_4 G-LingBot"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/phystwin/single_push_rope_4/G-NN_metrics.json",
+      "bytes": 6742,
+      "sha256": "583ffd2ae59ece79ed6028eaeab0a98aee07b26d74f6c26092ddb6d0324e9478",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "single_push_rope_4 G-NN"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/phystwin/single_push_rope_4/G-Q1_metrics.json",
+      "bytes": 6741,
+      "sha256": "2ddc82eb057504f0242ff46acb43b9fef7dcac621c9f6296b5bcd443c75b651d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "single_push_rope_4 G-Q1"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/probe/manifest.json",
+      "bytes": 3568,
+      "sha256": "f085cf0cc5884256540e01ae8813aa755b0bab95a2d461e1c073cb3f91320d0c",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "state probe index",
+        "file-level artifact index or primary result"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/e_interaction/pusht_result_summary.json",
+      "bytes": 33868,
+      "sha256": "4a5430487cbef3c5fd65f38c3dad00665efcde5549c2b59b7d1a6c43970c6b10",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/evaluation/complete.json",
+      "bytes": 1287,
+      "sha256": "6ca8447f230dd9a940217b9c23930c6cf086432313bd617394d936b7e32945c5",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/evaluation/faro_common_mask.json",
+      "bytes": 175115,
+      "sha256": "a64a0116e33398bf18c585b9685aeb4875899b3d36bb9d2dff65b64d8911ab72",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/evaluation/official_faro.json",
+      "bytes": 3975,
+      "sha256": "fbd3d6f46e4217fc208be0e347b6ccccf37104e3f8554de87f16cb169973fbb9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/mesh/DepthAndNormalMapsPoisson_poisson_mesh.ply",
+      "bytes": 51974980,
+      "sha256": "c1a7d9432712fa8229f46663fe9af2a39b907b31d43f7971d0705c2b3a615b6b",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "VR evaluation product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/mesh/official418/mesh_cull.ply",
+      "bytes": 71867922,
+      "sha256": "1441acb4af2a83f3212bafdc2c2ea42298bcfc2748e61f137700caf95126dd53",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR culled mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/mesh/official418/mesh_metrics.json",
+      "bytes": 144,
+      "sha256": "e9664df625dcd6e220cb0b0656e4dbd4d24da1d60ee9738b487a206910238cac",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/mesh/strict376/mesh_cull.ply",
+      "bytes": 70571423,
+      "sha256": "4e8a2afcfcbe294a9719c5c9549577a3e8066ca7c644aaa4a9240fb76dd8d507",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR culled mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/mesh/strict376/mesh_metrics.json",
+      "bytes": 146,
+      "sha256": "5c257915194eb25f0457b7921677e15395e062ae8dc8342a5e0e43e28076a088",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/training/VR0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 804213761,
+      "sha256": "38bcd2bb005b27b60c8e500e58df7d3a9c132836ac2f091c5a031bf84d3b998d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/training/VR0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 740902901,
+      "sha256": "0873a60036abc039e6c32dd18eeffd1cd347fa8103b60fdc21a796a4fe0d4a20",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/training/VR0C/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 680760757,
+      "sha256": "10e2695628213c3272ee9ae747011441ccd65f3f343074690a4afae67163a15d",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "VR 30k checkpoint",
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR0C/training_complete.json",
+      "bytes": 629,
+      "sha256": "cadc12dcaa339a820125f4dd72d5fd04dcb7b3639c8b09abe53b5026ad5fbba4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/evaluation/complete.json",
+      "bytes": 1282,
+      "sha256": "3afa130c31863e7d7473549ba8e2054d66203ebc2362129373f6058fef2a9f90",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/evaluation/faro_common_mask.json",
+      "bytes": 175115,
+      "sha256": "cfa8b9c976642dc49a649c1f0e8c57b7ebe464b889e10907d039e7ab46f75fb3",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/evaluation/official_faro.json",
+      "bytes": 3960,
+      "sha256": "9912638b557a0bf042c84b99ca15b4a0313d2f71696483fda3a401a0787943ab",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/mesh/DepthAndNormalMapsPoisson_poisson_mesh.ply",
+      "bytes": 52297850,
+      "sha256": "c46957351969a91e38291979a0601de8be9c13aed4274addf5b15fffc4f01ffc",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "VR evaluation product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/mesh/official418/mesh_cull.ply",
+      "bytes": 71154794,
+      "sha256": "ab8b5431ef619162f19d3967cf5c323a21266b3b9fe5d5134960e82734d927f4",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR culled mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/mesh/official418/mesh_metrics.json",
+      "bytes": 146,
+      "sha256": "54aa253b5978057d44753a4cf878b69c2097f44fe2eb06d9ba7b8ce5492f8688",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/mesh/strict376/mesh_cull.ply",
+      "bytes": 69839664,
+      "sha256": "6477fc1d9d93ed4e76e8eaea0648bd597d37738fd797b0b284ec18972d48033e",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR culled mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/mesh/strict376/mesh_metrics.json",
+      "bytes": 146,
+      "sha256": "fe7b73c40d2f873db164b9e2014f2eb5c4aac31ce80241c991ff76c19f8fa821",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/training/VR1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 804939905,
+      "sha256": "99436a8639544205f24d9bacf8b035b3192bfaf609f1ab8a957067624c361f06",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/training/VR1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 740900533,
+      "sha256": "7d25c152ddfa98fbae7bfc4b5802152e6aec990bca08420032b6378d48c620e9",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/training/VR1/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 681295541,
+      "sha256": "0808ac16b18657869f2d329318fa8efd0828f120944f8b867c392996aba2e1e8",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "VR 30k checkpoint",
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR1/training_complete.json",
+      "bytes": 624,
+      "sha256": "af3ee9b7fa4cbb3c44c82946b837fbea957054e69fbc541395221d27db27a8ec",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/evaluation/complete.json",
+      "bytes": 1282,
+      "sha256": "41bd8dbcf8fce82ba68732c0f1f36c8884c704697f72d59c39f21a8a4a454ada",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/evaluation/faro_common_mask.json",
+      "bytes": 175045,
+      "sha256": "b8c2a03503b36e6c2323e4817a142f508177dfd0d9a16990e6f8945bca8dc523",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/evaluation/official_faro.json",
+      "bytes": 3962,
+      "sha256": "ffa8d9a4d051c8a5b9f90bb7f91d6b4d004655c366c895e430efd0151aa4987d",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/mesh/DepthAndNormalMapsPoisson_poisson_mesh.ply",
+      "bytes": 45207275,
+      "sha256": "caa3e6a07edaebc1a51030cee5191674ab2cdc51f0eaf77f1adc911ee3c7cab9",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "VR evaluation product"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/mesh/official418/mesh_cull.ply",
+      "bytes": 136578391,
+      "sha256": "35d2ffbf9b20af950c56cce843ef5cfb93e2ef8f78c5a602064b3ce45db1be5f",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR culled mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/mesh/official418/mesh_metrics.json",
+      "bytes": 145,
+      "sha256": "f91a0c146bb420144e8c155d7f2a8797dac121d38a85636e1a7410c23a35e74a",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/mesh/strict376/mesh_cull.ply",
+      "bytes": 133982983,
+      "sha256": "723e52ad5468c5644e91a4460ac4def95583b7e5da4cd7d8cc2a3b88e36630ac",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR culled mesh"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/mesh/strict376/mesh_metrics.json",
+      "bytes": 143,
+      "sha256": "7d1330153f7e6dc5457c7d4ed09430a56b3672737aa258b392bfd3ae506db292",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR evaluation product",
+        "result receipt"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/training/VR2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000009999.ckpt",
+      "bytes": 806702977,
+      "sha256": "75ee88899c38ce8d77ef8d3838e8b84c921d5fa9b056149ef5cd9c34d97003ea",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/training/VR2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000019999.ckpt",
+      "bytes": 743894581,
+      "sha256": "8c74f68b237c15353b1dba6d327683f9125eca6b13d73732d1a3962bdcef0c59",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/training/VR2/dn-splatter/interactive-world-v1/nerfstudio_models/step-000029999.ckpt",
+      "bytes": 683948085,
+      "sha256": "c049f10224d2c0f6c4d3e1d0534b04016d4bf7880c653d6fe60ca510433232da",
+      "verification": "producer digest with a verified byte length",
+      "roles": [
+        "VR 30k checkpoint",
+        "VR recovery checkpoint"
+      ]
+    },
+    {
+      "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/f_vr/VR2/training_complete.json",
+      "bytes": 624,
+      "sha256": "c8c727f9a6dd5fe0de65d4e4e7d352a6cc53f80eaa7faf0be161b851a68c5423",
+      "verification": "SHA-256 readback",
+      "roles": [
+        "result receipt"
+      ]
+    }
+  ]
+}

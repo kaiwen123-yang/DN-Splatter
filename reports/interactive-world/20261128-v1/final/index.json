@@ -1,0 +1,32 @@
+{
+  "run_id": "interactive-world-20261128-v1",
+  "status": "completed",
+  "observed_at": "2026-11-29T09:21:08+08:00",
+  "files": [
+    {
+      "name": "artifacts.json",
+      "bytes": 141500,
+      "sha256": "56243d2f400e86ac992c5a3d2165265645489ca061660da3c99fa73c9da28567"
+    },
+    {
+      "name": "metrics.json",
+      "bytes": 225445,
+      "sha256": "b9f6a922b1d80047f6f0c60c1251e279d39db843552cd86d076222b0ab4b866c"
+    },
+    {
+      "name": "preview.jpg",
+      "bytes": 119216,
+      "sha256": "362b09cfdfffef4d79b362b6b7f726ba86c43f9268339992f8bf47504c53d727"
+    },
+    {
+      "name": "preview.mp4",
+      "bytes": 1937911,
+      "sha256": "b577149f33f8e2cd4001798a8f7012897cf12df96a2c135d6024bb24cae76564"
+    },
+    {
+      "name": "report.md",
+      "bytes": 8877,
+      "sha256": "b985f087bbace221d71176ebafe98a10d2bf4e32dc574250e3c7749b7c4d4c0d"
+    }
+  ]
+}
