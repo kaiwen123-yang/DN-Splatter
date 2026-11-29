@@ -1,0 +1,192 @@
+{
+  "method": "local_ridge",
+  "alpha": 0.001,
+  "k": 10,
+  "predictions": [
+    {
+      "case_name": "target_001",
+      "E_scale": 0.9567189635593327,
+      "density_scale": 1.355664930486588,
+      "details": {
+        "neighbors": [
+          "candidate_029",
+          "candidate_038",
+          "candidate_022",
+          "candidate_028",
+          "candidate_044",
+          "candidate_039",
+          "candidate_017",
+          "candidate_035",
+          "candidate_030",
+          "candidate_016"
+        ],
+        "distances": [
+          0.5213773409148886,
+          0.6535315321173387,
+          0.6862167377272386,
+          0.7101207582354848,
+          0.7789420040642373,
+          0.7826549844633819,
+          0.7916179256202417,
+          0.8193709653279452,
+          0.8424132109397802,
+          0.8637490862307188
+        ],
+        "alpha": 0.001,
+        "local_k": 10,
+        "fallback": "",
+        "clipped": false,
+        "raw_E_scale": 0.9567189635593327,
+        "raw_density_scale": 1.355664930486588
+      }
+    },
+    {
+      "case_name": "target_002",
+      "E_scale": 0.6177950263823295,
+      "density_scale": 1.6495502204555863,
+      "details": {
+        "neighbors": [
+          "candidate_019",
+          "candidate_018",
+          "candidate_004",
+          "candidate_005",
+          "candidate_017",
+          "candidate_009",
+          "candidate_051",
+          "candidate_038",
+          "candidate_003",
+          "candidate_052"
+        ],
+        "distances": [
+          0.544266025871621,
+          0.6733753295142058,
+          0.7461615253262395,
+          0.8169935605043557,
+          1.2581186613003055,
+          1.385927449791243,
+          1.4413272853098276,
+          1.492552249981765,
+          1.5282488019556157,
+          1.576284236318999
+        ],
+        "alpha": 0.001,
+        "local_k": 10,
+        "fallback": "",
+        "clipped": false,
+        "raw_E_scale": 0.6177950263823295,
+        "raw_density_scale": 1.6495502204555863
+      }
+    },
+    {
+      "case_name": "target_003",
+      "E_scale": 1.0512774305531698,
+      "density_scale": 1.1068125740404142,
+      "details": {
+        "neighbors": [
+          "candidate_033",
+          "candidate_026",
+          "candidate_048",
+          "candidate_034",
+          "candidate_037",
+          "candidate_049",
+          "candidate_042",
+          "candidate_043",
+          "candidate_027",
+          "candidate_050"
+        ],
+        "distances": [
+          0.2538177593340841,
+          0.48659588431928363,
+          0.5336379984431567,
+          0.5372435200639206,
+          0.6554956953978598,
+          0.7671842299077617,
+          0.8498118498587626,
+          0.867569673162066,
+          0.894621322129154,
+          1.0451107334342955
+        ],
+        "alpha": 0.001,
+        "local_k": 10,
+        "fallback": "",
+        "clipped": false,
+        "raw_E_scale": 1.0512774305531698,
+        "raw_density_scale": 1.1068125740404142
+      }
+    },
+    {
+      "case_name": "target_004",
+      "E_scale": 0.8040231264681656,
+      "density_scale": 1.6048589049845203,
+      "details": {
+        "neighbors": [
+          "candidate_031",
+          "candidate_035",
+          "candidate_030",
+          "candidate_044",
+          "candidate_023",
+          "candidate_022",
+          "candidate_036",
+          "candidate_032",
+          "candidate_039",
+          "candidate_040"
+        ],
+        "distances": [
+          0.28068702952920793,
+          0.33744895806412434,
+          0.3832111710487736,
+          0.3947980418741535,
+          0.40266360090060865,
+          0.4775596461688775,
+          0.49792843930535935,
+          0.5745772533996134,
+          0.5746177271901548,
+          0.6120564923036065
+        ],
+        "alpha": 0.001,
+        "local_k": 10,
+        "fallback": "",
+        "clipped": false,
+        "raw_E_scale": 0.8040231264681656,
+        "raw_density_scale": 1.6048589049845203
+      }
+    },
+    {
+      "case_name": "target_005",
+      "E_scale": 0.6986407322615709,
+      "density_scale": 1.2051501388914287,
+      "details": {
+        "neighbors": [
+          "candidate_021",
+          "candidate_014",
+          "candidate_015",
+          "candidate_020",
+          "candidate_027",
+          "candidate_028",
+          "candidate_013",
+          "candidate_016",
+          "candidate_002",
+          "candidate_047"
+        ],
+        "distances": [
+          0.17901887610362358,
+          0.1959098826839922,
+          0.28441126012361234,
+          0.7156157727565423,
+          0.730190794994463,
+          0.749247817534806,
+          0.8145306494375661,
+          0.836792717336354,
+          0.9546098734716133,
+          1.112381973510071
+        ],
+        "alpha": 0.001,
+        "local_k": 10,
+        "fallback": "",
+        "clipped": false,
+        "raw_E_scale": 0.6986407322615709,
+        "raw_density_scale": 1.2051501388914287
+      }
+    }
+  ]
+}

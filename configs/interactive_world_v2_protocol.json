@@ -1,0 +1,1637 @@
+{
+  "schema_version": "3.0",
+  "protocol_id": "interactive-world-20261129-v2",
+  "status": "planned",
+  "execution_started_by_this_document": false,
+  "completed_new_experiments_claimed": 0,
+  "created_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/kaiwen123-yang/DN-Splatter",
+  "source_commit": "74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20",
+  "source_plan": "docs/18_interactive_world_v2_plan.md",
+  "source_review": "reports/interactive-world-review/2026-11-29/README.md",
+  "source_literature": "reports/interactive-world-review/2026-11-29/literature.md",
+  "launch_prompt": "prompts/interactive_world_20261129.md",
+  "research_question": "怎样把真实RGB-D场景和灵波的几何先验，转成能接受动作、用交互证据持续校正、且生成数据能改善真实任务的显式对象世界？",
+  "contribution_status": "hypothesis_unproven",
+  "primary_deliverable": "同一真实对象的前缀重建、动作推进、独立观测核验、持久修订、停止观测后预测、配对数据与真实留出效用闭环",
+  "scope": {
+    "lingbot_depth": "条件深度候选与冻结RGB-D空间特征",
+    "lingbot_map": "有序空间上下文、相机/几何候选和回访线索",
+    "map2_gcr_available_in_public_base": false,
+    "external_revision_is_faithful_gcr_reproduction": false,
+    "deferred_foundation_training": [
+      "VLA",
+      "VA",
+      "World"
+    ],
+    "robot_actions_authorized_for_this_run": false,
+    "existing_v1_experiments_are_completed": true,
+    "repeat_old_six_hall_runs_or_zero_hole_vr_runs": false
+  },
+  "run": {
+    "run_id": "interactive-world-20261129-v2",
+    "expected_server_root": "/root/autodl-tmp/DN-Splatter",
+    "relative_run_directory": ".local/runs/interactive-world-20261129-v2",
+    "report_root": "reports/interactive-world-v2",
+    "latest_state": "reports/interactive-world-v2/latest.json",
+    "separate_from_v1": true,
+    "overwrite_v1_status_checkpoints_labels_or_exploratory_stream": false,
+    "entry_checks": [
+      "只读检查服务器与工作区",
+      "检查现存任务及锁",
+      "核验已存在资产hash",
+      "复用正确环境和缓存"
+    ],
+    "repeated_installation_bag_extraction_or_calibration": false,
+    "coordinator_writers": 1,
+    "coordinator_owns": [
+      "aggregate_status",
+      "DAILY_RESEARCH_LOG.md",
+      "git_commits"
+    ],
+    "workers_write": [
+      "lane_events",
+      "owned_artifacts",
+      "owned_receipts"
+    ],
+    "scientific_outcome_separate_from_execution_status": true,
+    "allowed_execution_states": [
+      "planned",
+      "ready",
+      "running",
+      "completed",
+      "equivalent_reused",
+      "blocked_asset",
+      "blocked_permission",
+      "blocked_evidence",
+      "failed_recoverable"
+    ]
+  },
+  "identity_and_causality": {
+    "hash_algorithm": "sha256",
+    "immutable_inputs_required": true,
+    "manifests_before_fit_or_generation": true,
+    "scientific_hashes_exclude_nonsemantic_log_timestamps": true,
+    "preserve_source_and_derived_lineage": true,
+    "record_for_each_artifact": [
+      "path",
+      "bytes",
+      "sha256",
+      "input_hashes",
+      "code_commit",
+      "config_hash",
+      "split_role",
+      "status"
+    ],
+    "record_for_each_revision": [
+      "world_id",
+      "object_id",
+      "case_id",
+      "evidence_time",
+      "available_at",
+      "previous_version",
+      "candidate_version",
+      "decision",
+      "consumer_hashes"
+    ],
+    "causal_online_evidence_rule": "available_at不得晚于当前预测时刻；使用未来帧的离线修订必须另表且不能回流在线预测",
+    "no_future_preprocessing": [
+      "对象GS/shape初始化",
+      "分割",
+      "跟踪",
+      "速度平滑",
+      "控制点筛选"
+    ],
+    "video_reference_is_ground_truth_by_default": false,
+    "no_test_selected_hyperparameters_or_thresholds": true
+  },
+  "datasets": {
+    "hall": {
+      "train_frames": 1478,
+      "validation_frames": 184,
+      "development_test_frames": 184,
+      "all_frames": 1846,
+      "image_width": 1280,
+      "image_height": 720,
+      "depth_quantity": "optical_axis_Z",
+      "depth_unit": "m",
+      "primary_candidate_depth_range_m": [
+        0.3,
+        6
+      ],
+      "original_finite_positive_sensor_depth_preserved": true,
+      "measured_outside_primary_range_is_not_a_hole": true,
+      "pose_reference": "frozen_B2",
+      "sensor_and_B2_are_independent_ground_truth": false,
+      "exploratory_1846_stream_role": "frozen_diagnostic_only",
+      "exploratory_1846_may_fit_scale_or_prior_or_threshold": false,
+      "validation_reference_pixels_v1": 29222080,
+      "development_test_reference_pixels_v1": 29100252,
+      "natural_hole_pixels_v1": 901836249,
+      "new_confirmation_requires": "未参与方案选择的独立序列或对象",
+      "quality_outer_folds": 5,
+      "quality_grouping": "沿用已冻结10秒采集组；重复acquisition/depth/RGB源合并，跨角色近邻净化",
+      "quality_near_duplicate_purge_preserved": true
+    },
+    "vr": {
+      "train_frames": 376,
+      "within_capture_frames": 42,
+      "different_capture_frames": 186,
+      "total_frames": 604,
+      "image_width": 738,
+      "image_height": 994,
+      "per_frame_intrinsics_source": "original_ARKit",
+      "registered_frame_identity_source": "frozen_COLMAP_registry",
+      "original_train_sensor_pixels": 275823072,
+      "original_train_natural_holes": 0,
+      "within_faro_reference_pixels": 26525046,
+      "different_capture_faro_reference_pixels": 114993165,
+      "faro_role": "evaluation_only",
+      "faro_in_selector_fit_or_calibration": false,
+      "faro_depth_mask": "finite Z > 0.1 m",
+      "mesh_crop_camera_counts": {
+        "strict_train_only": 376,
+        "historical_official": 418
+      },
+      "new_zero_hole_completion_dn_training_allowed": false,
+      "existing_transfer_receipts": [
+        {
+          "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/vr_transfer/hall_fold0_zero_shot.json",
+          "bytes": 643262,
+          "sha256": "9b8243bbdb376acf54dc9cbd67252f5e4900bd12d3a3df14174610405f850eb8",
+          "availability_in_current_session": "manifest_only_readback_required"
+        },
+        {
+          "path": "/root/autodl-tmp/DN-Splatter/.local/runs/interactive-world-20261128-v1/a_depth/vr_transfer/vr_train_only_adaptation.json",
+          "bytes": 657747,
+          "sha256": "0bfb725d7163bf86a78d8761fb7afb3fc8ab44701af20c196c29cd8f5eea847a",
+          "availability_in_current_session": "manifest_only_readback_required"
+        }
+      ]
+    },
+    "pusht": {
+      "episodes": 60,
+      "fit_episodes": 36,
+      "calibration_episodes": 12,
+      "development_test_episodes": 12,
+      "preserve_episode_ids": true,
+      "new_label_branch": "track_v3",
+      "old_labels_immutable": true,
+      "development_test_reference_time_positions": 10082,
+      "known_nominal_hz_for_description_only": 30,
+      "actual_timestamps_must_be_checked": true,
+      "current_v1_rgb_labels_status": "suspected_identity_switch_requires_audit",
+      "single_rgb_proxy_is_independent_physical_ground_truth": false
+    },
+    "gausstwin": {
+      "official_source_commit": "353949a6d31cb9194eb7991935cb375e28613550",
+      "target_objects": 2,
+      "target_sequences_per_object": 4,
+      "target_total_sequences": 8,
+      "target_split_per_object": {
+        "fit": 2,
+        "calibration": 1,
+        "confirmation": 1
+      },
+      "target_total_split": {
+        "fit": 4,
+        "calibration": 2,
+        "confirmation": 2
+      },
+      "sequence_unit": "完整独立序列，不裁切同一序列充数",
+      "asset_manifest_and_split_before_fit": true,
+      "generalization_claim": "seen_object_unseen_episode",
+      "unseen_object_generalization_claim_allowed": false,
+      "actual_insufficient_assets": "先发布真实可行split，只阻塞相关外部确认",
+      "missing_independent_reference": "仅评价留出相机等代理，降级证据结论",
+      "missing_action": "仅做tracking/geometry，不虚构动作条件动力学",
+      "confirmation_prefix_state_initialization_allowed": true,
+      "confirmation_global_physics_or_threshold_fit_allowed": false,
+      "confirmation_prefix_adaptation": "单列，不与冻结方法混算",
+      "official_PBD": "独立原作者跟踪基线",
+      "project_rigid_engine": "MuJoCo",
+      "project_is_unchanged_official_physics_reproduction": false
+    },
+    "phystwin": {
+      "existing_rope_cases": 2,
+      "reported_recorded_time_indices_to_recover": 16,
+      "read_all_recorded_indices_and_per_case_receipts": true,
+      "kernel_engine": "Warp",
+      "official_kernel_call_equals_full_system_identification_reproduction": false
+    },
+    "piper": {
+      "robot": "Piper H",
+      "wrist_camera": "DaBai DC1",
+      "episodes": 50,
+      "existing_train_episodes": 40,
+      "existing_validation_episodes": 10,
+      "rows": 33360,
+      "independent_calibration_check_views": 9,
+      "depth_in_existing_manifest": false,
+      "action_semantics": "t+50ms未来实测关节/夹爪状态，不是发送command",
+      "nominal_hz_for_description_only": 20,
+      "actual_timestamps_must_be_checked": true,
+      "use_existing_K_D_handeye_FK": true,
+      "allowed_work": [
+        "只读相机/对象跟踪",
+        "RGB几何迁移",
+        "已有独立标定视角核验"
+      ],
+      "forbidden_claims": [
+        "force辨识",
+        "command_to_response辨识"
+      ],
+      "repeat_full_calibration_or_send_robot_action": false
+    }
+  },
+  "lane_dependencies": {
+    "A": {
+      "can_start": [
+        "v1资产回收",
+        "已冻结train输入核验"
+      ],
+      "required_before_training": [
+        "A特征/掩码/角色manifest"
+      ],
+      "does_not_wait_for": [
+        "B局部位姿",
+        "C完整DN"
+      ]
+    },
+    "B": {
+      "can_start": [
+        "既有匹配与原生射线核验"
+      ],
+      "required_before_fit": [
+        "B专属target/donor/fit/audit角色manifest"
+      ],
+      "does_not_wait_for": [
+        "A质量头",
+        "C完整DN"
+      ]
+    },
+    "C": {
+      "required_before_training": [
+        "A候选/outer-fold监督冻结",
+        "N1/N2/N3接受及source配额冻结",
+        "公共初始化/采样/损失身份核验"
+      ],
+      "waits_for_B_pose_updates": false
+    },
+    "D": {
+      "can_start": [
+        "raw真实对象资产核验",
+        "公共world接口"
+      ],
+      "required_for_lingbot_branch": [
+        "A冻结深度/质量候选"
+      ],
+      "required_for_scientific_claims": [
+        "合法前缀",
+        "独立或明确代理的reference"
+      ]
+    },
+    "E": {
+      "E0_can_start_immediately": true,
+      "E1_requires": [
+        "E0对应label根hash",
+        "D合法资产与状态接口"
+      ],
+      "E2_requires": [
+        "D真实对象接口",
+        "A对应冻结候选",
+        "可核验动作与reference"
+      ],
+      "E3_requires": [
+        "E0标签链",
+        "E1/E2冻结world身份",
+        "D功能合同",
+        "非空足量共同有效bank"
+      ]
+    },
+    "F": {
+      "continuous": true,
+      "does_not_wait_for_all_training": true,
+      "includes": [
+        "独立评价",
+        "媒体",
+        "资源准入",
+        "日志",
+        "发布回读"
+      ]
+    }
+  },
+  "lanes": {
+    "A": {
+      "title": "条件几何与风险",
+      "status": "planned",
+      "readback_before_new_inference": {
+        "vr_transfer_reports": 2,
+        "hall_natural_packets": 1478,
+        "r4_refinement_counters": [
+          "geometry_supported",
+          "reallocated_parents",
+          "tangent_split_parents"
+        ],
+        "existing_masked_representation_conditions": 13302,
+        "rerun_correct_old_conditions": false,
+        "per_frame_statistics": [
+          "holes",
+          "accepted",
+          "source",
+          "independent_support_groups",
+          "reliable_free_space_conflict",
+          "pose_suspect",
+          "native_beam_reuse",
+          "loss_weight_mass",
+          "visibility_state"
+        ]
+      },
+      "conditioning": {
+        "principal_representation": "footprint_aware",
+        "frame_count": 1478,
+        "deletion_rates": [
+          0,
+          0.05,
+          0.15,
+          0.3
+        ],
+        "deletion_unit": "valid_native_depth_observation_source",
+        "regenerate_after_deletion": [
+          "native_visibility",
+          "D2C_projection",
+          "source_descendants",
+          "footprint"
+        ],
+        "deletion_of_only_one_RGB_child_allowed": false,
+        "task_masks": [
+          "native_footprint_bundle",
+          "contiguous_block",
+          "geometric_boundary_band"
+        ],
+        "mask_definitions": "复用v1已冻结任务mask，输入变换身份一致；不复用旧primary AND NOT boundary评分错误",
+        "natural": {
+          "total_conditions": 5912,
+          "reusable_zero_deletion_conditions": 1478,
+          "new_deletion_conditions": 4434
+        },
+        "task_masked": {
+          "total_conditions": 17736,
+          "reusable_zero_extra_deletion_conditions": 4434,
+          "new_nested_deletion_conditions": 13302,
+          "order": [
+            "先隐藏完整task原生源及后代",
+            "再对剩余可见原生源施加额外删除",
+            "重做D2C/footprint",
+            "该条件独立推理"
+          ],
+          "unmasked_natural_uncertainty_features_in_masked_task": false
+        },
+        "rgb_only": {
+          "feature_conditions": 1478,
+          "depth_input": "all_missing",
+          "depth_prediction_required": false
+        },
+        "new_depth_and_feature_condition_pairs": 17736,
+        "new_feature_only_conditions": 1478,
+        "total_new_condition_records_if_all_zero_deletion_caches_match": 19214,
+        "separate_official_forward_accounting": {
+          "conditional_depth_calls": 17736,
+          "conditional_feature_calls_including_rgb_only": 19214,
+          "total_calls": 36950,
+          "status": "planned_reference_count_not_completed_or_hard_runtime_cap",
+          "shared_encoder_forward_allowed_only_after_output_equivalence_validation": true
+        },
+        "cache_reuse_requires_equal": [
+          "RGB_hash",
+          "K_hash",
+          "representation",
+          "visible_native_source_hash",
+          "model_revision_and_weights",
+          "inference_config",
+          "pixel_mapping"
+        ],
+        "nonmatching_zero_condition_cache": "重新产生正确缓存并单列额外条件/调用量，不假称复用",
+        "natural_scoring_domain": "未扰动原始传感器的natural_hole mask；额外删除的已知读数另标，不改变自然孔洞分母",
+        "diagnostics": [
+          "depth_MAD",
+          "depth_range",
+          "feature_cosine_change",
+          "source_lineage",
+          "actual_visible_input_count"
+        ],
+        "sensitivity_is_true_error_or_ground_truth": false
+      },
+      "quality_heads": {
+        "definitions": [
+          {
+            "id": "G",
+            "candidates": [
+              "nearest",
+              "footprint",
+              "other_view_near",
+              "other_view_far"
+            ],
+            "mdm_derived_depth_features": false,
+            "token": "zero",
+            "perturbation_features": "zero"
+          },
+          {
+            "id": "GD",
+            "candidates": [
+              "nearest",
+              "footprint",
+              "other_view_near",
+              "other_view_far",
+              "MDM"
+            ],
+            "mdm_derived_depth_features": true,
+            "token": "zero",
+            "perturbation_features": "zero"
+          },
+          {
+            "id": "GDF",
+            "candidates": [
+              "nearest",
+              "footprint",
+              "other_view_near",
+              "other_view_far",
+              "MDM"
+            ],
+            "mdm_derived_depth_features": true,
+            "token": "frozen_RGBD_PCA32",
+            "perturbation_features": "zero"
+          },
+          {
+            "id": "GDFU",
+            "candidates": [
+              "nearest",
+              "footprint",
+              "other_view_near",
+              "other_view_far",
+              "MDM"
+            ],
+            "mdm_derived_depth_features": true,
+            "token": "frozen_RGBD_PCA32",
+            "perturbation_features": "legal_nested_condition_statistics"
+          },
+          {
+            "id": "GD_shuffled_token",
+            "candidates": [
+              "nearest",
+              "footprint",
+              "other_view_near",
+              "other_view_far",
+              "MDM"
+            ],
+            "mdm_derived_depth_features": true,
+            "token": "frozen_within_role_and_condition_spatial_permutation",
+            "perturbation_features": "zero"
+          },
+          {
+            "id": "GD_RGB_only_token",
+            "candidates": [
+              "nearest",
+              "footprint",
+              "other_view_near",
+              "other_view_far",
+              "MDM"
+            ],
+            "mdm_derived_depth_features": true,
+            "token": "frozen_all_depth_missing_PCA32",
+            "perturbation_features": "zero"
+          }
+        ],
+        "folds": 5,
+        "epochs_per_head_fold": 30,
+        "planned_head_fold_fits": 30,
+        "planned_head_epochs": 900,
+        "optimizer": {
+          "name": "AdamW",
+          "lr": 0.001,
+          "weight_decay": 0.01,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08
+        },
+        "hidden_layers": [
+          64,
+          64
+        ],
+        "output_error_classes": 4,
+        "inherited_error_bin_edges_m": [
+          0.05,
+          0.1,
+          0.2
+        ],
+        "shared_input_schema_with_zero_padding": true,
+        "extra_feature_schema_must_be_frozen_before_fit": true,
+        "pca_dimensions": 32,
+        "pca_and_normalization_fit_only": true,
+        "backbone_trainable": false,
+        "max_pixels_per_frame_per_task_mask": 4096,
+        "pixel_samples_and_batch_order_paired_between_heads": true,
+        "model_selection": "fit内部留出的完整采集组，不能用outer或test",
+        "threshold_calibration": "独立cal角色",
+        "natural_supervision_model": "该帧自己的outer-fold模型",
+        "five_fold_ensemble_for_natural_supervision_allowed": false,
+        "full_train_head_for_natural_supervision_allowed": false,
+        "shuffled_control_not_just_channel_permutation": true,
+        "controls_auto_spawn_DN_runs": false,
+        "main_C_N3_head": "GDF"
+      },
+      "calibration": {
+        "target_abs_depth_error_m": 0.1,
+        "target_empirical_wrong_fraction_among_accepted": 0.05,
+        "additional_contact_error_thresholds_m": [
+          0.01,
+          0.02
+        ],
+        "strata": [
+          "selected_source",
+          "task_mask_type",
+          "depth_bin"
+        ],
+        "sparse_stratum_merge_policy_frozen_before_outer_evaluation": true,
+        "intervals_unit": "independent_acquisition_group",
+        "report": [
+          "reference_denominator",
+          "accepted",
+          "wrong",
+          "risk",
+          "coverage",
+          "group_confidence_intervals",
+          "rejected",
+          "unknown"
+        ],
+        "natural_hole_missingness_transfer_guaranteed": false,
+        "no_independent_natural_reference": "只报支持/冲突/覆盖/unknown，不造自然孔洞准确率",
+        "vr_roles": [
+          "frozen_hall_fold0_zero_shot",
+          "VR_train_only_adaptation"
+        ],
+        "faro_used_for_head_selection": false
+      },
+      "evidence_policy": {
+        "trusted_free_space_conflict": "可靠相机、独立测量和有效光线共同确认才硬否决",
+        "suspect_pose_or_unobservable": "unknown",
+        "preserve_all_original_valid_sensor_values": true,
+        "hypothesized_prior_allowed": true,
+        "hypothesized_prior_requires_separate_label_and_low_weight": true,
+        "deterministic_collider_requires": "真实测量或独立几何确认",
+        "unknown_geometry_collision_policy": "保守范围或明确的多假设，不能静默转成确定表面"
+      }
+    },
+    "B": {
+      "title": "空间基准与记忆",
+      "status": "planned",
+      "all_training_targets": 1478,
+      "anchor_caps_per_group": [
+        24,
+        96,
+        384
+      ],
+      "recover_target_ids": [
+        1304,
+        1305,
+        1514
+      ],
+      "failure_funnel": [
+        "no_matches",
+        "no_metric_depth",
+        "insufficient_RANSAC",
+        "unobservable",
+        "fit_good_audit_bad",
+        "native_ray_regression",
+        "accepted"
+      ],
+      "completed_artifact_precedence": "matches_complete优先于滞后progress计数",
+      "windows": {
+        "difficult_events": [
+          {
+            "target_ids": [
+              1304,
+              1305
+            ],
+            "merge_adjacent_as_one_event": true
+          },
+          {
+            "target_ids": [
+              1514
+            ],
+            "merge_adjacent_as_one_event": false
+          }
+        ],
+        "initial_half_window_main_timeline_positions": 20,
+        "training_frames_only": true,
+        "extend_by_complete_groups_or_retrieve_external_window_anchors_if_needed": true,
+        "normal_windows": 3,
+        "normal_window_selection": "仅train/cal，按时间覆盖与可观测性预选冻结",
+        "planned_independent_events_before_overlap_audit": 5,
+        "report_actual_independent_events_and_unique_frames": true
+      },
+      "methods": [
+        "fixed_B2",
+        "frozen_Map",
+        "shared_RANSAC_PnP_initialization",
+        "local_joint_camera_geometry_backend"
+      ],
+      "planned_window_method_assignments_before_deduplication": 20,
+      "role_manifest": {
+        "required_before_fit": true,
+        "fields": [
+          "target",
+          "donor",
+          "acquisition_group",
+          "fit_or_audit",
+          "spatial_tiles",
+          "time_range",
+          "evidence_time",
+          "available_at"
+        ],
+        "fit_audit_groups_disjoint": true,
+        "fit_audit_spatial_tiles_disjoint": true,
+        "adjacent_same_group_frames_are_independent_support": false,
+        "donor_B2_uncertainty_explicit": true
+      },
+      "map_throughput": {
+        "full_ordered_stream_frames_per_method": 1478,
+        "methods": [
+          "hot_model_serial",
+          "hot_model_prefetch"
+        ],
+        "persistent_configuration": 302,
+        "common_preflight_frames": 8,
+        "report_cold_load_and_first_compile_separately": true,
+        "independent_stream_cache_state": true,
+        "causal_order_preserved": true,
+        "output_equivalence_required_before_replacing_frozen_main_stream": true,
+        "native_scale_is_metric_without_calibration": false
+      },
+      "metrics": [
+        "common_ray_error",
+        "fixed_denominator_coverage",
+        "P95",
+        "free_space_conflict",
+        "window_boundary_continuity",
+        "normal_window_negative_transfer",
+        "registration_confidence",
+        "static_false_retraction"
+      ],
+      "closeness_to_B2_is_truth": false,
+      "ATE_without_independent_pose_reference": false,
+      "offline_future_frame_revision_in_online_action_prediction": false
+    },
+    "C": {
+      "title": "DN因果矩阵",
+      "status": "planned",
+      "groups": [
+        {
+          "id": "N0",
+          "quality_head": null,
+          "hole_supervision": false,
+          "meaning": "sensor-only TV-off公共基线"
+        },
+        {
+          "id": "N1",
+          "quality_head": "G",
+          "hole_supervision": true,
+          "meaning": "无MDM的传统候选扩展"
+        },
+        {
+          "id": "N2",
+          "quality_head": "GD",
+          "hole_supervision": true,
+          "meaning": "加入MDM候选/派生特征并重训选择器的整体输出路径"
+        },
+        {
+          "id": "N3",
+          "quality_head": "GDF",
+          "hole_supervision": true,
+          "meaning": "固定来源混合下的MDM特征排序增益，不含U"
+        }
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "planned_runs_before_exact_equivalence_deduplication": 12,
+      "updates_per_run": 240000,
+      "planned_total_updates_before_deduplication": 2880000,
+      "completed_runs_claimed": 0,
+      "common": {
+        "normal_TV_enabled": false,
+        "sensor_loss": "preserve_original",
+        "normal_supervision_loss": "preserve_original_except_TV_off",
+        "poses": "frozen_B2",
+        "image_wh": [
+          1280,
+          720
+        ],
+        "growth_stop_update": 120000,
+        "gaussian_population_cap": 2071347,
+        "initial_gaussians_paired_within_seed": true,
+        "sampler_order_paired_within_seed": true,
+        "cache_identities_include_seed_when_seed_affects_payload": true,
+        "checkpoint_every_updates": 10000,
+        "validation_every_updates": 30000,
+        "validation_frames_each_node": 184,
+        "main_export_update": 240000,
+        "main_export_products": [
+          "model_depth",
+          "TSDF",
+          "supported_Poisson",
+          "fixed_ROI"
+        ],
+        "val_selected_checkpoints_separate_table": true,
+        "hall_dataparser_metric_scale_expected": 1,
+        "B_pose_update_integration": false
+      },
+      "quotas": {
+        "shared_min_groups": [
+          "N1",
+          "N2",
+          "N3"
+        ],
+        "exclude_N0_from_min": true,
+        "bucket_axes": [
+          "frame",
+          "missingness",
+          "distance_to_original_sensor",
+          "frozen_proxy_depth_bin"
+        ],
+        "bucket_metadata_source": "common_original_sensor_metadata",
+        "natural_depth_proxy": "frozen_NN",
+        "method_selected_depth_for_bucket_assignment": false,
+        "match_source_quotas_between": [
+          "N2",
+          "N3"
+        ],
+        "deterministic_unique_pixel_assignment": true,
+        "source_budget_policy": "先冻结每方法唯一候选选择，再求可行source共同配额并下采样；不得重复pixel凑量",
+        "N1_total_budget_matches_final_N2_N3_total": true,
+        "empty_sparse_merge_rule_frozen_before_training": true,
+        "unavailable_budget": "记录实际差异，不声称等覆盖，不强造监督",
+        "all_zero_bucket": "共同为零并跳过",
+        "report_unmatched_offline_risk_coverage": true,
+        "N1_N2_source_replacement_disclosed": true,
+        "interpretation_limit": "N3-N2是固定source混合下的特征排序增益；非完整来源选择增益"
+      },
+      "hole_loss": {
+        "formula_per_bucket": "0.1 * lambda_sensor * sum(a_i * w_tier_i * log1p(abs(z_pred_i - z_candidate_i))) / K_ref",
+        "metric_depth_unit": "m",
+        "relative_lambda": 0.1,
+        "K_ref": "预先冻结的该bucket共同可行接受配额",
+        "denominator_is_sum_of_weights": false,
+        "tier_weights": {
+          "independently_supported": 1,
+          "hypothesized": 0.1,
+          "reliable_conflict": 0
+        },
+        "tier_evidence_rules_frozen_before_training": true,
+        "tier_rule_same_for_N2_N3": true,
+        "zero_K_ref": "skip_term",
+        "finite_positive_gather_before_residual": true,
+        "zero_times_NaN_allowed": false,
+        "per_frame_bucket_aggregation": "用K_ref/sum_active_K_ref加权各bucket损失；冻结共同聚合，避免bucket数量放大总辅助权重",
+        "per_group_posthoc_lambda_adjustment": false,
+        "record_at_common_preregistered_updates": [
+          "sensor_gradient_norm",
+          "hole_gradient_norm",
+          "gradient_cosine",
+          "accepted_pixels",
+          "K_ref",
+          "weight_sum",
+          "nonfinite_count"
+        ]
+      },
+      "attribution": {
+        "N1_minus_N0": "传统候选辅助监督的整体作用",
+        "N2_minus_N1": "MDM深度输出及派生特征/重训选择器的整体路径作用，不是单一数值替换",
+        "N3_minus_N2": "相同source配额和辅助损失合同下的MDM特征排序作用",
+        "repeated_seeds_not_independent_scenes": true,
+        "do_not_expand_old_R3_soft_gate_or_R4_tangent_split_unchanged": true,
+        "one_pixel_foam_pattern_is_physical_tooth_thickness_GT": false
+      }
+    },
+    "D": {
+      "title": "同一对象世界与事务记忆",
+      "status": "planned",
+      "bundle_fields": [
+        "world_id",
+        "object_id",
+        "case_id",
+        "object_local_surface_or_GS",
+        "metric_mesh_or_primitive_collider",
+        "K",
+        "T",
+        "qpos",
+        "qvel",
+        "physics_parameter_ranges",
+        "evidence_provenance",
+        "unknown_surfaces",
+        "version"
+      ],
+      "consumer_hashes_required": [
+        "render_tensors",
+        "collider_vertices_faces",
+        "physics_parameters",
+        "physics_state",
+        "local_predictions",
+        "model_cache"
+      ],
+      "same_collider_and_physics_parameters_is_new_geometry_dynamics_treatment": false,
+      "differing_RGB_alone_is_new_physical_world": false,
+      "confirmed_geometry_only_for_deterministic_collider": true,
+      "rendering": {
+        "true_simulated_RGB_required": true,
+        "photo_with_dragged_mask_is_dynamic_GS_render": false,
+        "rigid_GS_means_and_covariance_rotated_with_same_SE3": true,
+        "same_version_for_render_collision_dynamics": true,
+        "outputs": [
+          "RGB",
+          "metric_optical_Z",
+          "normal",
+          "object_id"
+        ],
+        "static_RGB_must_change_after_friction_update": false
+      },
+      "engines": {
+        "project_rigid_loop": "MuJoCo",
+        "official_GaussTwin_baseline": "PBD",
+        "official_PhysTwin_rope_kernel": "Warp",
+        "apply_MuJoCo_solref_solimp_to_other_engines": false,
+        "isolate_display_only_Isaac_dependency_when_possible": true,
+        "alter_shared_CUDA_installation": false
+      },
+      "interface": [
+        "reset(snapshot)",
+        "step(action,dt)",
+        "observe(camera)",
+        "propose_update(evidence)",
+        "commit_update(candidate)",
+        "rollback(version)",
+        "replay(actions)"
+      ],
+      "step_outputs": [
+        "state",
+        "contact",
+        "penetration",
+        "version"
+      ],
+      "transaction_contract": {
+        "proposal_uses_isolated_candidate_state_and_cache": true,
+        "committed_state_mutated_before_acceptance": false,
+        "on_reject_identity_unchanged": [
+          "committed_geometry",
+          "committed_local_prediction",
+          "committed_model_cache",
+          "committed_physics_state",
+          "committed_consumer_version"
+        ],
+        "proposal_reinference_and_persistent_commit_recorded_separately": true,
+        "rejected_candidate_local_prediction_cannot_replace_committed_prediction": true,
+        "reject_test_separate_from_post_commit_rollback_test": true,
+        "atomic_commit_all_consumers": true,
+        "shape_change_requires": [
+          "recompute_contact",
+          "mass_inertia_contract",
+          "preregistered_feasible_state_projection",
+          "correction_energy_receipt"
+        ],
+        "infeasible_candidate_transaction": "reject_without_committed_mutation"
+      },
+      "functional_matrix": {
+        "frozen_world_selection_source": "cal_only",
+        "fixed_worlds": 1,
+        "event_types": [
+          "occlusion_reappearance",
+          "camera_bias",
+          "wrong_depth",
+          "identity_swap",
+          "geometry_inset_5mm",
+          "geometry_outset_5mm"
+        ],
+        "initial_states_per_event_type": 8,
+        "total_event_initial_state_cases": 48,
+        "distinct_strategies": [
+          "M0_frozen",
+          "M1_current_state_only",
+          "M2_persistent_geometry_collision",
+          "M2_V_without_visibility",
+          "M2_U_without_uncertainty"
+        ],
+        "strategy_count": 5,
+        "planned_functional_replays": 240,
+        "control_steps_per_replay": 150,
+        "planned_control_steps": 36000,
+        "M2_W_without_writeback": {
+          "expected_equivalent_to": "M1_current_state_only",
+          "verify_equivalence_then_reuse": true,
+          "counted_as_additional_distinct_experiment": false
+        },
+        "event_size_seed_and_observability_manifest_frozen": true,
+        "controlled_error_reference": "unperturbed_reference_world",
+        "controlled_error_reference_is_real_world_GT": false,
+        "geometry_error_pass_requires_observed_changes": [
+          "collider",
+          "render_from_distinguishing_view",
+          "subsequent_action_response"
+        ]
+      },
+      "shared_with_E": {
+        "E2_condition_matrix_reexecuted_or_double_counted_as_D": false,
+        "common_case_input_and_receipt_ids": true,
+        "physical_parameters_frozen_after_E2_prefix": true,
+        "E2_persistent_update_changes": [
+          "local_geometry",
+          "collision",
+          "evidence"
+        ],
+        "E2_hidden_parameter_update_allowed": false
+      },
+      "rollback_state": [
+        "geometry",
+        "render_tensors",
+        "collider",
+        "qpos",
+        "qvel",
+        "actuator_ctrl",
+        "actuator_internal_state",
+        "engine_time",
+        "warmstart",
+        "contact_cache",
+        "controller_lag_history",
+        "physics_parameters",
+        "evidence_ledger",
+        "model_cache",
+        "local_prediction",
+        "RNG"
+      ],
+      "rollback_validation": "相同完整snapshot和actions重放，验证消费者身份与动力输出；不能只查旧pose或version整数",
+      "real_nonzero_revision_is_scientific_goal_not_forced_acceptance_gate": true,
+      "zero_real_accepted_updates_allowed_as_negative_result": true,
+      "weaken_evidence_gate_to_make_nonzero_update": false
+    },
+    "E": {
+      "title": "交互与数据效用",
+      "status": "planned",
+      "E0": {
+        "purpose": "修复并审计参考对象身份，重建相关缓存身份链",
+        "recover": [
+          "60_episode_labels_and_replays",
+          "per_episode_probe_statistics",
+          "full_rope_recorded_time_metrics",
+          "all_failed_synthetic_trajectories_per_version_148_each_report_ID_intersection_and_union",
+          "initial_state_bank"
+        ],
+        "audit": {
+          "development_test_episodes": 12,
+          "preregistered_blind_frames_per_episode": 12,
+          "preregistered_blind_frames_total": 144,
+          "sampling_strata": [
+            "random",
+            "contact",
+            "occlusion"
+          ],
+          "additional_targeted_video_frames": [
+            119,
+            449
+          ],
+          "fit_cal_tracker_repair_uses_separate_frames": true,
+          "freeze_rules_before_relabeling": true,
+          "full_reference_time_positions": 10082,
+          "report_categories": [
+            "valid",
+            "unknown",
+            "wrong",
+            "coverage"
+          ],
+          "remove_difficult_frames_to_raise_accuracy": false,
+          "use_model_predictions_as_reference_labels": false
+        },
+        "label_root_hashes": {
+          "separate_roots": [
+            "fit",
+            "calibration",
+            "development_test"
+          ],
+          "fields": [
+            "sorted_episode_ids",
+            "RGB_timestamps",
+            "action_timestamps",
+            "tracker_code",
+            "frozen_K_T",
+            "tracker_config",
+            "label_bytes"
+          ],
+          "new_branch": "track_v3"
+        },
+        "dependency_hash_chain": [
+          {
+            "artifact": "fitting",
+            "depends_on": [
+              "fit_label_root",
+              "calibration_label_root",
+              "fitting_code_config",
+              "geometry",
+              "action_provenance"
+            ]
+          },
+          {
+            "artifact": "initial_bank",
+            "depends_on": [
+              "fit_label_root",
+              "causal_velocities",
+              "controller_lag_history",
+              "seed",
+              "bank_code_config"
+            ]
+          },
+          {
+            "artifact": "generation",
+            "depends_on": [
+              "initial_bank_hash",
+              "geometry_consumer_hash",
+              "physics_parameters_hash",
+              "simulator_code_config",
+              "action_bank_hash"
+            ]
+          },
+          {
+            "artifact": "probe_training",
+            "depends_on": [
+              "fit_label_root",
+              "calibration_label_root",
+              "window_manifest",
+              "normalization",
+              "synthetic_dataset_hash",
+              "sampling_config",
+              "model_optimizer_seed"
+            ]
+          },
+          {
+            "artifact": "evaluation",
+            "depends_on": [
+              "development_test_label_root",
+              "checkpoint_hash",
+              "metric_code_config",
+              "evaluation_time_index"
+            ]
+          }
+        ],
+        "invalidate_descendants_on_changed_dependencies": true,
+        "reuse_polluted_fitting_bank_or_selected_checkpoint_after_label_repair": false,
+        "only_test_label_root_changed": "仅重评依赖test标签的评价，不无条件重训"
+      },
+      "E1": {
+        "geometry_factors": [
+          "G0_original",
+          "Gm_independent_evidence_revised",
+          "Gref_official_measurement_reference"
+        ],
+        "physics_factors": [
+          "P0_fixed",
+          "P1_fit_only"
+        ],
+        "maximum_distinct_worlds": 6,
+        "deduplicate_Gref_equals_G0": true,
+        "oracle_Gref": {
+          "condition": "来自未来帧、test或完整真值",
+          "diagnostic_only": true,
+          "training_generator_allowed": false,
+          "model_selection_allowed": false,
+          "parameter_fitting_allowed": false,
+          "ineligible_factorial_cells": "标记oracle限制，不为补齐6格在oracle上拟合P1"
+        },
+        "parameter_search": {
+          "servo_and_delay_fit_episodes": 36,
+          "per_eligible_geometry_sobol_candidates": 128,
+          "per_eligible_geometry_adaptive_candidates": 128,
+          "total_candidates_per_eligible_geometry": 256,
+          "fit_contact_windows_per_episode": 2,
+          "fit_contact_window_seconds": 1,
+          "total_fit_contact_windows": 72,
+          "fit_candidate_window_evaluations_per_eligible_geometry": 18432,
+          "fit_top_candidates_for_calibration": 8,
+          "calibration_full_episodes": 12,
+          "calibration_candidate_episode_evaluations_per_eligible_geometry": 96,
+          "parameter_names_are_engine_specific": true,
+          "absolute_mass_inertia_identification_without_force": false
+        },
+        "episodes_per_world": 60,
+        "observation_modes": [
+          "no_new_observation",
+          "observe_every_1_frame",
+          "observe_every_3_frames",
+          "observe_every_15_frames",
+          "60_frame_dropout_after_prefix"
+        ],
+        "modes_per_world": 5,
+        "maximum_episode_mode_replays_before_deduplication": 1800,
+        "prefix_and_time_policy_frozen_in_case_manifest": true,
+        "report_pre_and_post_observation_separately": true,
+        "comparisons": [
+          "constant_position",
+          "constant_velocity",
+          "physics_prediction"
+        ],
+        "state_correction_updates_velocity_and_contact_feasibility": true,
+        "generator_assets_from": [
+          "fit",
+          "calibration"
+        ],
+        "test_episode_branch_writes_back_training_assets": false
+      },
+      "E2": {
+        "evidence_factors": [
+          "raw_visible_plus_NN",
+          "raw_visible_plus_MDM",
+          "raw_visible_plus_quality_selection"
+        ],
+        "physics_factors": [
+          "fixed",
+          "fit_only"
+        ],
+        "update_factors": [
+          "state_only",
+          "persistent"
+        ],
+        "conditions_per_case": 12,
+        "existing_rope_cases": 2,
+        "planned_rope_condition_assignments_before_equivalence_deduplication": 24,
+        "target_new_RGBD_cases": 8,
+        "target_new_RGBD_condition_assignments_before_equivalence_deduplication": 96,
+        "actual_assets_required_before_claiming_case_count": true,
+        "physics_parameters_frozen_after_prefix": true,
+        "persistent_updates_allowed_after_prefix": [
+          "local_geometry",
+          "collision",
+          "evidence"
+        ],
+        "persistent_updates_of_physics_parameters": false,
+        "attribution_tables": [
+          {
+            "name": "observation",
+            "initial_state": "允许各方法估计x0，必须报告e0"
+          },
+          {
+            "name": "dynamics",
+            "initial_state": "强制共同x0/v0，比较后续漂移"
+          },
+          {
+            "name": "persistent_memory",
+            "initial_state": "固定当前后验，只改变可复用资产"
+          }
+        ],
+        "paired_controls": [
+          "initial_state_contract",
+          "action_sequence",
+          "observation_count",
+          "reference",
+          "timestamps"
+        ],
+        "prefix_processing_is_causal": true,
+        "bidirectional_whole_episode_tracking_for_online_initialization": false,
+        "velocity_estimation": "causal_difference",
+        "action_modes": {
+          "planned_command": "可作为可部署已知输入",
+          "future_measured_hand_or_joint_proxy": "仅offline_realized_control_conditioned，不称可部署输入",
+          "future_object_or_RGB_derived_action": "forbidden_in_strict_causal_main_branch; do_not_infer_actions_from_future_object_outcomes",
+          "absent_action": "tracking_geometry_only",
+          "legacy_external_frozen_controller_trace": "offline_given_u_diagnostic_only; disclose_video_tracking_and_future_visibility_selection; never_upgrade_to_causal_main_result",
+          "strict_causal_controller_identity_and_selection": "prefix_only; no_future_object_RGB_to_predictor_or_action_recovery"
+        },
+        "timestamps": {
+          "use_actual_RGB_depth_action_reference_times": true,
+          "inherit_GaussTwin_60fps_or_paper_25Hz_blindly": false,
+          "convert_150_steps_to_5_seconds_without_dt": false
+        },
+        "rope_primary_times_s": [
+          0.1,
+          0.25,
+          0.5
+        ],
+        "report": [
+          "initial_error",
+          "post_prefix_drift",
+          "point_correspondence",
+          "topology",
+          "contact",
+          "uncertainty",
+          "coverage"
+        ],
+        "additional_times_s_when_reference_exists": [
+          1,
+          2
+        ],
+        "references_and_negative_controls": [
+          "raw_all_current_observations_upper_bound",
+          "no_update",
+          "constant_position",
+          "constant_velocity",
+          "zero_controller",
+          "shuffled_controller"
+        ],
+        "principal_claim_requires_prediction_after_observations_stop": true,
+        "improved_tracking_proves_correct_physics": false,
+        "full_PhysTwin_identification_claim_requires_full_pipeline": true
+      },
+      "E3": {
+        "initial_action_bank": {
+          "paired_initial_states_and_actions": 1024,
+          "control_steps_per_episode": 150,
+          "state_fields_include": [
+            "qpos",
+            "qvel",
+            "controller_lag_history"
+          ],
+          "initial_contact_check_required": true,
+          "state_and_action_quotas_fit_only": [
+            "near_zero",
+            "no_contact",
+            "contact",
+            "sliding",
+            "rotation"
+          ],
+          "identical_bank_and_action_ids_across_worlds": true
+        },
+        "world_versions": [
+          {
+            "id": "S0",
+            "geometry": "G0",
+            "physics": "P0"
+          },
+          {
+            "id": "SP",
+            "geometry": "G0",
+            "physics": "P1"
+          },
+          {
+            "id": "SG",
+            "geometry": "Gm",
+            "physics": "P0"
+          },
+          {
+            "id": "SGP",
+            "geometry": "Gm",
+            "physics": "P1"
+          }
+        ],
+        "maximum_distinct_world_versions": 4,
+        "maximum_generated_episodes": 4096,
+        "maximum_control_steps": 614400,
+        "generated_episodes_completed_claimed": 0,
+        "new_observations_during_generation": false,
+        "quality_gates": {
+          "preserve_all_failures": true,
+          "strata": [
+            "finite",
+            "penetration_over_5mm",
+            "falling",
+            "energy_abnormality"
+          ],
+          "penetration_failure_threshold_m": 0.005,
+          "main_probe_selection": "全部distinct方法的共同有效ID交集",
+          "report_full_bank_validity_and_unfiltered_sensitivity": true,
+          "empty_common_intersection_or_missing_key_contact_stratum": "coverage_failure，阻塞相关合成probe主比较，其他可执行分支继续",
+          "fill_budget_by_copying_tiny_trajectory_set": false,
+          "minimum_unique_coverage_policy_frozen_from_fit_before_generation": true
+        },
+        "probes": {
+          "data_conditions": [
+            "RealOnly",
+            "Real_plus_resampledReal",
+            "Real_plus_S0",
+            "Real_plus_SP",
+            "Real_plus_SG",
+            "Real_plus_SGP"
+          ],
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "updates_per_probe": 30000,
+          "maximum_training_runs": 30,
+          "maximum_total_updates": 900000,
+          "completed_training_runs_claimed": 0,
+          "real_batch_per_update": 64,
+          "extra_batch_for_augmentation_conditions": 64,
+          "RealOnly_has_equal_total_sample_exposure_to_augmented": false,
+          "resampled_real_controls_extra_exposure": true,
+          "freeze_paired": [
+            "real_sample_stream",
+            "loss_scale",
+            "auxiliary_lambda",
+            "initialization",
+            "optimizer",
+            "architecture",
+            "selection_rule"
+          ],
+          "auxiliary_lambda_and_architecture_manifest_required_before_training": true,
+          "synthetic_equivalence_based_on": [
+            "all_training_array_hashes",
+            "sampling_configuration",
+            "actual_consumer_inputs"
+          ],
+          "version_label_difference_alone_requires_new_training": false,
+          "single_identical_trajectory_proves_whole_world_equivalent": false,
+          "action_negative_controls": [
+            "shuffled_action",
+            "zero_action",
+            "no_future_action"
+          ],
+          "extra_small_action_probe": "仅为具体归因风险需要，先冻结任务和预算；不能以此替代主有效矩阵"
+        },
+        "primary_statistics": {
+          "comparisons": [
+            "SGP_minus_S0",
+            "SGP_minus_SP",
+            "SGP_minus_SG"
+          ],
+          "primary_metric": "episode_equal_weight_position_error_at_2s",
+          "secondary_horizons_s": [
+            0.5,
+            1
+          ],
+          "secondary_metrics": [
+            "angle",
+            "contact"
+          ],
+          "bootstrap_unit": "whole_episode",
+          "pair_seeds": true,
+          "overlapping_windows_are_independent_samples": false,
+          "required_strata": [
+            "moving",
+            "contact",
+            "near_zero"
+          ],
+          "publish_sufficient_statistics": true,
+          "missing_2s_reference": "不补未来、不报该主指标；单列可用时域",
+          "CI_crosses_zero_or_labels_unverified": "不能宣称校准生成器更有效",
+          "positive_result_required_for_execution_completion": false
+        }
+      }
+    },
+    "F": {
+      "title": "外部评价、媒体、资源与日记",
+      "status": "planned",
+      "required_readback": [
+        "VR_zero_shot",
+        "VR_train_only_adaptation",
+        "strict_Faro",
+        "v1_hash_receipts"
+      ],
+      "new_zero_hole_VR_DN_run": false,
+      "hall_evaluation": {
+        "full_development_test_frames": 184,
+        "fixed_sensor_reference_pixels": 29100252,
+        "main_common_update": 240000,
+        "val_selected_table_separate": true,
+        "distinguish": [
+          "model_depth_error",
+          "mesh_hit_conditional_error",
+          "fixed_reference_coverage",
+          "independent_geometry_evidence"
+        ]
+      },
+      "media": {
+        "panels": [
+          "real_RGB",
+          "independent_simulated_RGB",
+          "reference_and_predicted_outline",
+          "depth",
+          "collider",
+          "action",
+          "observation_injected",
+          "world_version"
+        ],
+        "segments": [
+          "before_after_first_contact",
+          "frozen_stratified_failure",
+          "maximum_drift_diagnostic",
+          "full_episode"
+        ],
+        "maximum_drift_selects_method_winner": false,
+        "old_real_RGB_overlay_is_simulation_video": false,
+        "receipts": [
+          "full_sequence_index",
+          "actual_frame_count",
+          "source_segment",
+          "timestamps",
+          "sha256"
+        ]
+      },
+      "daily_log": {
+        "path": "DAILY_RESEARCH_LOG.md",
+        "timezone": "Asia/Shanghai",
+        "writer": "single_coordinator",
+        "append_per_calendar_day": true,
+        "fields": [
+          "objectives",
+          "changed_files",
+          "command_summary",
+          "input_identities",
+          "completed_work_units",
+          "problems",
+          "causes_and_fixes",
+          "metrics_and_denominators",
+          "uncertainty",
+          "failure_cases",
+          "resource_bottlenecks",
+          "remaining_dependencies",
+          "resume_commands",
+          "GitHub_commits"
+        ],
+        "high_frequency_resource_events": "separate_JSONL",
+        "repeated_progress_tables_without_explanation_are_sufficient": false,
+        "concurrent_worker_log_overwrite": false
+      }
+    }
+  },
+  "resources": {
+    "declared_cpu_cores_total": 25,
+    "declared_gpu_memory_gb": 96,
+    "declared_host_memory_gb": 120,
+    "admission_uses_observed_runtime_bytes_not_declared_capacity_alone": true,
+    "logical_lanes": 6,
+    "initial_GPU_heavy_worker_slots": [
+      2,
+      3
+    ],
+    "maximum_candidate_concurrency": 6,
+    "CPU_example_allocation": {
+      "GPU_workers_total": 9,
+      "B_geometry": 4,
+      "E_physics": 4,
+      "F_evaluation_IO": 4,
+      "coordinator": 1,
+      "unallocated_reserve": 3
+    },
+    "CPU_budget_is_global_not_per_lane": true,
+    "control_OpenMP_BLAS_threads_per_worker": true,
+    "D_E_ready_critical_tasks_get_next_available_GPU_slot_before_C_round_robin": true,
+    "preempt_or_rollback_running_C_optimizer_to_benchmark": false,
+    "run_small_MLP_seeds_in_batched_workers_when_valid": true,
+    "physical_search_and_bootstrap_prefer_CPU": true,
+    "historical_TSDF_host_RAM_gib": 53,
+    "host_and_GPU_memory_admitted_separately": true,
+    "shared_readonly_mmap": true,
+    "bounded_prefetch_and_write_queues": true,
+    "measure": [
+      "PSS",
+      "USS",
+      "cgroup_memory",
+      "GPU_allocated",
+      "GPU_reserved",
+      "IOwait",
+      "queue_wait",
+      "same_stage_effective_throughput"
+    ],
+    "increase_concurrency_only_if": [
+      "相同工作单位/阶段有效吞吐提高",
+      "输入数据不缩水",
+      "正式预算不缩水",
+      "主存和显存均可承载"
+    ],
+    "benchmark_on": [
+      "正式任务固定工作单位",
+      "独立基准副本"
+    ],
+    "duplicate_updates_counted_as_new": false,
+    "mix_frames_and_training_steps_into_one_speed": false,
+    "GPU_utilization_is_sole_success_metric": false
+  },
+  "persistence_and_stop_policy": {
+    "experiment_wall_clock_completion_limit_enabled": false,
+    "deadline_driven_kill_or_shutdown": false,
+    "experiment_timeout_watchdog": false,
+    "automatic_machine_shutdown": false,
+    "deadline_progress_fields_forbidden": [
+      "noon_progress",
+      "planning_target"
+    ],
+    "fixed_epochs_updates_samples_are_experimental_budgets": true,
+    "short_network_read_timeout_allowed": true,
+    "apply_network_timeout_to_training_process": false,
+    "health_failures": [
+      "nonfinite",
+      "corrupt_input",
+      "OOM",
+      "invalid_identity",
+      "broken_causal_contract"
+    ],
+    "health_failure_action": "保存可恢复状态、隔离受影响任务、修复；不因墙钟到点终止",
+    "missing_asset_blocks_only_dependent_branch": true,
+    "scientific_failure_is_not_early_budget_exit_when_valid_intervention_exists": true,
+    "resume": {
+      "next_step": "saved_step + 1",
+      "remaining_updates": "declared_budget - (saved_step + 1)",
+      "restore": [
+        "model",
+        "optimizer",
+        "scheduler",
+        "sampler_queue",
+        "RNG",
+        "recovery_identity"
+      ],
+      "append_fresh_full_240k_after_resume": false
+    },
+    "exact_equivalence": {
+      "allowed": true,
+      "require_semantic_consumer_or_full_training_input_hash_equality": true,
+      "require_same_sampling_and_configuration": true,
+      "receipt_fields": [
+        "canonical_task",
+        "reused_task",
+        "input_hashes",
+        "consumer_hashes",
+        "equivalence_reason",
+        "saved_work_units"
+      ],
+      "mere_version_name_equality_or_difference_sufficient": false,
+      "all_zero_hole_supervision_must_be_detected": true,
+      "label_repair_can_invalidate_previous_equivalence": true
+    },
+    "preregistration_fields_to_freeze_before_dependent_execution": [
+      "A额外特征schema与输入槽",
+      "A fit内部model-selection采集组",
+      "A稀疏校准层合并规则",
+      "B target/donor/fit/audit与窗口manifest",
+      "C missingness/距离/proxy-depth桶及合并规则",
+      "C实际配额、source匹配和梯度记录位置",
+      "D事件种子/尺度/可观察条件/状态投影容差",
+      "E各case合法初始化前缀与时间合同",
+      "E3唯一轨迹/接触覆盖门",
+      "E3 probe架构/优化器/auxiliary lambda/选点规则"
+    ],
+    "freeze_implementation_choices_without_reasking_user_when_already_authorized": true
+  },
+  "completion_and_publication": {
+    "execution_complete_requires": "全部有效预注册任务达到预算并完整评价，或真实不可替代的资产/权限阻塞附已完成其余分支；等价复用有完整receipt",
+    "environment_installed_or_tmux_started_or_plan_committed_is_complete": false,
+    "functional_evidence_required": [
+      "three_consumer_version_consistency",
+      "isolated_proposal_rejection",
+      "post_commit_full_rollback",
+      "controlled_geometry_effect",
+      "causal_action_prediction"
+    ],
+    "scientific_claims_require": [
+      "reference_label_validity",
+      "nonzero_distinct_intervention",
+      "paired_budgets",
+      "independent_or_explicit_proxy_evaluation",
+      "reported_uncertainty"
+    ],
+    "valid_negative_outcomes": [
+      "N3_no_added_benefit",
+      "calibration_not_better_than_S0",
+      "zero_reliable_real_revision",
+      "external_reference_unavailable",
+      "insufficient_common_valid_bank"
+    ],
+    "deliverables": [
+      "code",
+      "protocol",
+      "identity_and_split_manifests",
+      "full_matrices",
+      "per_group_and_episode_statistics",
+      "consumer_and_rollback_receipts",
+      "same_world_action_videos",
+      "failure_and_negative_results",
+      "resource_measurements",
+      "daily_log",
+      "resume_commands"
+    ],
+    "GitHub_publish": [
+      "small_JSON",
+      "reports",
+      "code",
+      "previews",
+      "daily_log"
+    ],
+    "large_assets": {
+      "location": "server",
+      "receipt": [
+        "path",
+        "bytes",
+        "sha256"
+      ]
+    },
+    "read_back_remote_commit_after_push": true,
+    "create_new_archive_on_user_computer": false,
+    "delete_server_assets_after_push": false,
+    "force_push": false,
+    "modify_other_projects": false,
+    "preserve_environment_isolation": true,
+    "use_project_authorized_official_or_AutoDL_network_acceleration": true
+  }
+}

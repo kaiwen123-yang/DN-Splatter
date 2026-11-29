@@ -1,0 +1,60 @@
+{
+  "audit_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "source_commit": "74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20",
+  "review_scope": "Published 12s hall montage and 60s PushT montage sampled and fault frames inspected; not all server full-length videos or raw label NPZ",
+  "media": [
+    {
+      "file": "preview.mp4",
+      "source_url": "https://github.com/kaiwen123-yang/DN-Splatter/blob/74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20/reports/interactive-world/20261128-v1/final/preview.mp4",
+      "bytes": 1937911,
+      "sha256": "b577149f33f8e2cd4001798a8f7012897cf12df96a2c135d6024bb24cae76564",
+      "frames": 60,
+      "fps": 5,
+      "duration_s": 12,
+      "dimensions": [
+        1024,
+        614
+      ]
+    },
+    {
+      "file": "pusht_heldout_60s.mp4",
+      "source_url": "https://github.com/kaiwen123-yang/DN-Splatter/blob/74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20/reports/interactive-world/20261128-v1/previews/pusht_heldout_60s.mp4",
+      "bytes": 2740320,
+      "sha256": "71e5d101bbfb6899052c3590d7192402e32c40b29b77eb185bee205765e6ff3e",
+      "frames": 1800,
+      "fps": 30,
+      "duration_s": 60,
+      "dimensions": [
+        960,
+        266
+      ]
+    },
+    {
+      "file": "hall_proxy.png",
+      "source_url": "https://github.com/kaiwen123-yang/DN-Splatter/blob/74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20/reports/interactive-world/20261128-v1/previews/hall_proxy.png",
+      "bytes": 1165299,
+      "sha256": "fc5ac64b3fb051a83119d7314272bbac0b52527fa880502e693a21acf792060e"
+    }
+  ],
+  "frame_observations": [
+    {
+      "file": "media/pusht_0119.jpg",
+      "video_frame_zero_based": 119,
+      "video_time_s": 3.966666666666667,
+      "episode": 1,
+      "episode_local_time_s": 3.966666666666667,
+      "observed": "Shared RGB reference and online prior outline lie on white robot end effector, while T block remains lower on table; overlays show online 0.0cm vs openloop 22.1cm",
+      "interpretation": "Strong suspected target identity switch; no whole-dataset contamination rate established"
+    },
+    {
+      "file": "media/pusht_0449.jpg",
+      "video_frame_zero_based": 449,
+      "video_time_s": 14.966666666666667,
+      "episode": 8,
+      "episode_local_time_s": 4.966666666666667,
+      "observed": "Same end-effector identity-switch pattern; online 0.0cm vs openloop 21.3cm",
+      "interpretation": "Independent fault example, requires raw label and blind identity audit"
+    }
+  ]
+}

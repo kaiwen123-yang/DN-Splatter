@@ -4960,3 +4960,90 @@ D 线实测支撑面的代理物体接触为 51/90 控制步。E 线 RGB 跟踪�
 完整对照、质量头归因、真实交互、全部评价分母和视频见[最终报告](reports/interactive-world/20261128-v1/final/report.md)。
 
 <!-- interactive-world-evidence 28a6a74e068ebda4 -->
+
+## 2026-11-29｜第一轮完成后的源码、日志与视频审计；发布同一对象闭环 v2 计划
+
+### 本日研究目标与执行范围
+
+用户的研究目标继续为：从真实场景重建出能接受动作、随交互校准、生成有效训练数据的可交互世界；尤其要结合灵波的条件几何/空间表征，而不只继续堆静态重建训练。用户授权整批并行推进、使用25CPU/96GB显存，取消后台墙钟完成时间，GitHub推送后不新建电脑归档，并要求单独文件详细记录每天所做、所解和未解。本根文件继续作为唯一可读总日记，不另建多份同义日志。
+
+本次ChatGPT审计环境没有建立AutoDL服务器会话。完成的是固定GitHub源码/状态/指标回读、发布视频下载与抽帧、描述性数值复算、三路并行专项研究/方法互审、KnockGS官方CPU示例复现和新计划/协议/提示词编写。没有新AutoDL训练、没有真实机器人动作。v2状态明确planned；不得把推送计划写成服务器任务已运行。
+
+### 冻结输入与已完成量
+
+- DN-Splatter审计提交：74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20；Git树d0879b2fa844d955dac06e130c2daaabd4725737。
+- final/metrics.json Git blob：f8c300219e3d62e99217758391e1bc21aa0c0bcc；225445bytes；SHA-256 b9f6a922b1d80047f6f0c60c1251e279d39db843552cd86d076222b0ab4b866c。
+- 第一轮latest.json Git blob：c5a62863d9a83cacd5e052f173073b3cc0811591；86533bytes。脚本现在拒绝使用与固定提交不符的输入。
+- 六个大厅训练各240k，共1,440,000；VR三个各30k，共90,000；场景累计1,530,000。另十五个小预测器各20k，共300,000；不同任务更新数分列。
+- 4,434个mask/frame对、13,302份输入表示；1,536条生成轨迹、230,400控制步。R6/R7因没有accepted pose未触发，不能算遗漏。
+- 自有Piper数据只读核验提交b7a8420a4c93f30cd4e9517e7d788797a96935ee：50episodes、40/10、33360行/27614有效，发布载荷未含depth，actions是未来实测state而非发送命令。
+
+### 并行审计实际分工
+
+几何分支审阅candidate/footprint/MDM/quality/loss/growth/VR；空间分支审阅Map scale/stream/local pose、visibility记忆和资源；交互分支审阅RGB tracker、replay、physics、generation/probe、PhysTwin以及Piper数据合同。主审计负责固定来源、媒体检查、复算、综合研究问题与计划，并对候选方案做交叉审稿。三路独立工作帮助发现因果混杂和接口缺口；文稿最终由单一coordinator整合，避免各worker覆盖根状态/日记。
+
+### 视频实际检查与新发现
+
+下载并核验固定提交的大厅preview.mp4：1937911bytes，SHA-256 b577149f33f8e2cd4001798a8f7012897cf12df96a2c135d6024bb24cae76564；1024×614、5fps、60frames/12s。PushT预览2740320bytes，SHA-256 71e5d101bbfb6899052c3590d7192402e32c40b29b77eb185bee205765e6ff3e；960×266、30fps、1800frames/60s。hall_proxy.png SHA-256 fc5ac64b3fb051a83119d7314272bbac0b52527fa880502e693a21acf792060e。用ffprobe核对参数，用ffmpeg抽均匀/片尾帧并实际查看contact sheets与故障原帧。查看范围不包括服务器全部完整长视频或原始NPZ。
+
+关键故障：frame119（e1局部3.97s）与449（e8局部4.97s），Shared RGB reference绿色T轮廓覆盖白色机械臂末端，真实T块仍在更低的桌面；online同样跟末端却显示0.0cm，openloop显示22.1/21.3cm。主审计和交互审计分别查看两张原帧，判断为强烈疑似身份切换，尚未得到全数据污染率。代码机制与其相符：颜色阈值可能接纳暖光末端、robot exclusion仅投影线段、全场rescue每30帧触发、缺实例/最大运动连续性门。
+
+影响：旧35mm开环、3mm在线和probe约9%改善均先标为“相对该RGB参考”的历史数值，不再作为可靠真实物理/数据收益。修复方案是固定随机+接触/遮挡富集的盲审、完整robot mask与实例连续性、保留unknown与覆盖；不能用物理预测伪造标签。fit/cal/test各自根hash，依赖传播到fitting、bank、generation、probe train与eval。只test改变只重评，fit/cal改变重建受影响资产，保留旧分支以重算污染影响。
+
+媒体脚本另证实60s片是12条test各取最初5s，四栏同一真实RGB叠轮廓，不是独立模拟渲染。新媒体合同包含真实与模拟RGB、Z/碰撞/动作、观测注入标记、版本、首次接触/遮挡/失败分层和完整episode。
+
+### 几何和灵波贡献的复算与解释修正
+
+R1/R2/R3自然孔洞接受509421/761830/113674073，相同分母901836249；分别0.05649%/0.08448%/12.60474%。R3是R2的149.21倍，59.320%footprint、35.902%nearest、4.744%MDM供值。R3学习筛选未保留R2独立多视角/自由空间硬门。原loss每图均值，不是像素量149倍直接放大loss149倍；真正混杂是覆盖、来源、有效帧和梯度方向。Q0也含MDM深度/差值，不能当无灵波基线。
+
+Q1人工隐藏原生束覆盖68.606%高于Q0 63.930%，连续块63.362%高于59.820%，是值得继续验证的特征信号；边界风险5.339%、组区间5.090%–5.598%，未达到5%目标。人工mask不能保证自然孔洞风险，模型假设不能直接成为碰撞真值。
+
+共同240k/184开发test/29100252sensor像素下，R0C MAE13.17cm，R2 13.10，R3 12.82，R4 12.28，R5 12.11；R3 P95反而46.36cm。R5简单关TV胜复杂R4若干指标，新矩阵补sensor-only TV-off。支持Poisson约62.5%–63%正确覆盖，薄边仍不稳，泡沫84/84投影collapse不等于真实物理齿厚测量。VR自然孔洞0，附加监督0，禁止再以零干预完整训练证明补洞收益；回收既有结构遮挡迁移。
+
+### Map、记忆和对象世界的真实缺口
+
+1478目标完成，1154有fit、324无fit；仅3个预注册可发布帧未通过，1304/1305同一相邻事件。9850/9881是progress每50对写、complete另写造成状态显示滞后，目前无31对漏跑证据；精确target gate仍待服务器小JSON。
+
+Map分组尺度使同视图MAE0.488→0.401m、正确覆盖16.71→45.68%；跨视图覆盖7.37→21.12%，但条件P95重尾从4.669→5.890m，早期局部组退化。尺度收益不等于全程坐标一致。有序流稳态60.112s，加载/编译后端到端257.201s，历史199.611s；CPU输入逐位相同但GPU输出非等价，差异原因未定且是原生单位。主位姿继续冻结旧输出。
+
+桌面动作演示仅0.247×0.1365m支撑patch+合成T代理，固定真实照片和sensor Z，没有DN对象高斯动态绑定。51/90接触与可重放是接口正例，不是全厅真实物体重建成功。M1/M2 surface更新相同，M2只有旧pose查询，不是完整rollback；9017次被规则判为前景遮挡的比较未触发撤回，分类本身尚无独立真值验证，233次静态疑似错误撤回不是正确发现动态对象。
+
+新接口把render/collision/step绑定同一对象资产，candidate proposal隔离，reject不污染已提交state/cache；几何修改、碰撞修改、物理参数和渲染hash分列。回滚恢复引擎内部状态、控制lag历史、RNG和资产，不只qpos。真实证据不足允许零修订；受控错误用来验证功能，不强迫真实数据出现正更新。
+
+### 动作与数据效用的复算
+
+C2/C3复制关系使512/512轨迹逐位相同；重训同义组浪费计算。每版本148/512穿透>5mm，probe旧代码只筛finite。新规则补初态速度/lag、接触对/首个穿透/持续时间和能量检查，主比较用共同有效ID交集，附全bank有效率；交集为空就明确coverage failure，不复制样本凑预算。
+
+2s回合等权三seed均值/样本SD：RealOnly21.681±1.194mm；resampled22.632±2.038；C0 19.724±0.608；C2/C3 19.997±0.379。C0比RealOnly约9.02%低，C2约7.77%，C2比C0反而高0.272mm；这些还受标签问题制约。8311重叠窗口只有12独立episode，不能扩大独立样本量或从边际CI伪造paired CI。0.5s保持不动更好，须补运动/接触/近零层。
+
+PhysTwin两绳子方向相反，0.5s只有8/9个点；官方4个Warp内核真实使用，但非完整官方辨识，先分开e0、节点身份、拓扑与后续漂移。E2 fixed/fit physics在prefix后冻结，persistent只改几何/碰撞/证据，以免因子混杂。观察初态贡献、共同x0动力学贡献、固定当前后验下持久资产贡献分三表。未来控制代理、未来对象信息及前处理泄漏分别禁止/标注。
+
+### 最新论文与本次已完成的轻量复现
+
+按官方论文/项目/代码读LingBot-Depth/Map2、GaussTwin、Few-Shot Neural Differentiable Simulator、physics-constrained clutter Real2Sim、CRISP、KnockGS、SMORE、ReScene、M2R、MonoCal、4DPM、PhysTwin。原始来源、代码开放边界和具体借鉴单列literature.md。SMORE全文提醒joint历史推理可能已改局部预测，reject loop并不自动恢复，故新增事务隔离；ReScene已有历史GS恢复，GaussTwin已有物理/视觉绑定，不能把“加记忆”称新贡献。Map2 base不含GCR，本项目研究外部显式修订。
+
+KnockGS固定提交d922f0c8cd8d63de87e5c4812362c7a835b41a4a，12官方文件blob匹配，54候选/5query，公开CPU CLI和2官方unittest通过。Ficus预计算特征的联合相对参数误差：默认27.3126%、nearest5.0962%、KNN3.7085%、globalridge3.7158%、localridge0.6291%。未运行MPM、Pillow完整实验、ProbeB或机器人；这是可复现的小型参数估计模块，不是用户世界的准确率。运行回执/预测/manifest纳入本次报告。
+
+### 已落地的新一轮方案与资源决策
+
+A：1478帧、0/5/15/30%原生束删除，masked必须先隐藏目标再嵌套扰动，防GT泄漏；新增17736个depth+feature条件，另1478 RGB-only特征。六头×五折×30epoch，分层校准/OOF；condition与forward调用分列。
+
+B：全1478失败漏斗、24/96/384锚点、合并困难事件和三个正常窗×四后端，单独role manifest；offline未来修订记录available_at，不能提前用于在线预测；冷/热完整Map对照。
+
+C：N0–N3×42/43/44×240k，共计划12组2.88M；TV-off/原始位姿/seed等固定。N0不参加补洞配额min，N2/N3匹配来源；低权重hole损失除冻结K_ref，不能被除权重和抵消。实际等价组去重。
+
+D：真实RGB-D对象建立三个消费者；48功能事件×五种distinct策略=240回放；共享E条件case_id，不重复计量。GaussTwin官方PBD基线与本项目MuJoCo世界区分，物理参数不可混用。
+
+E：60回合标签/机制拆解、2rope至少24条件、目标2对象8独立序列4fit/2cal/2confirmation（同对象新episode，不是新对象泛化）；1024初态×最多4世界=4096轨迹614400步；六数据组×五seed×30k=最多900k probe更新。新label与有效交集先行，真实/辅助样本暴露和选择规则配对。
+
+F：共同分母、完整输出、逐episode配对统计、真正模拟视频、资源和每日日志。上一轮有效15.9817h GPU均值85.46%、峰24.26GiB，不能称设备整夜闲置；增加并发需看真实吞吐。25CPU全局共享，GPU先2–3重槽、D/E优先下一槽，按效益增加4–6；TSDF约53GiB主存须预算。
+
+取消未来noon_progress/planning_target与墙钟kill；保留本文件过去回执原文作为历史，不再使用其中中午目标调度。无证据表明旧任务被该目标kill，因此不虚构事故。无自动关机，无新增用户电脑归档，无删除服务器资产。
+
+### 修改文件、验证与接续入口
+
+新增docs/18、v2机器协议、完整启动词、2026-11-29审计README/文献/derived_metrics/media_audit、关键帧、KnockGS receipts、只读复算脚本和v2 planned状态；根README/AGENTS入口从第一轮改为v2，历史冻结结果不覆盖。本日追加保留原日记全部字节在前，不删改过去实测。
+
+复算命令：python scripts/review_interactive_world_v1.py --metrics 固定metrics --status 固定latest --media-dir 固定媒体 --output 新derived_metrics。已实际运行并核对源blob、来源计数闭合、训练计数、均值/SD和三个媒体hash。新文档/JSON/路径和预算在发布前交叉核对；GitHub推送使用当前head作为parent和expected_sha，禁止force；推送后读回提交、树与关键内容核验。本节所属Git提交即本次发布身份，避免在提交前捏造自己的hash。
+
+下一执行者读取AGENTS.md → docs/18_interactive_world_v2_plan.md → configs/interactive_world_v2_protocol.json → prompts/interactive_world_20261129.md → 本次审计与现有服务器状态。若已有v2进程从真实saved_step+1接续，不能追加整轮预算；若无服务器访问只报告具体阻塞并做可完成部分。计划与实测分开，科学失败与执行失败分开；最终以有有效干预的完整对照和未参与选择的真实证据决定是否支持研究假设。

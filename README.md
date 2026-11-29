@@ -1,10 +1,14 @@
 # DN-Splatter：重建与可校准交互世界
 
-**当前进入“灵波支持的可校准交互世界”阶段；下一轮计划已制定，新的训练/仿真尚未执行。** 以 LingBot-Depth 的条件几何和 MDM 表征、Map 的可修订空间记忆为主线，同时推进五组完整 DN 对照、对象/碰撞资产、动作校准、配对训练数据和真实留出评价。VLA/VA/World 大模型训练继续暂缓。
+**2026-11-29：第一轮六组大厅240k与三组VR30k已全部完成，共1.53M场景训练更新，另15个probe共300k；新的v2计划已制定，尚未在本次审计会话中启动AutoDL实验。** 当前主目标是从真实场景形成能接受动作、随交互校准、生成有效训练数据的同一对象世界。
 
-[完整计划](docs/17_interactive_world_plan.md) · [Codex 启动提示词](prompts/interactive_world_20261128.md) · [机器协议](configs/interactive_world_protocol.json) · [日志/视频复核](reports/interactive-world-review/2026-11-28/README.md) · [18 项文献与复现边界](reports/interactive-world-review/2026-11-28/literature.md) · [每日详细记录](DAILY_RESEARCH_LOG.md) · [新阶段状态](reports/interactive-world/latest.json)
+[最新日志/视频/源码审计](reports/interactive-world-review/2026-11-29/README.md) · [v2完整计划](docs/18_interactive_world_v2_plan.md) · [Codex启动提示词](prompts/interactive_world_20261129.md) · [机器协议](configs/interactive_world_v2_protocol.json) · [13项文献与方法定位](reports/interactive-world-review/2026-11-29/literature.md) · [每日详细研究记录](DAILY_RESEARCH_LOG.md) · [v2状态](reports/interactive-world-v2/latest.json)
 
-**本轮实行六条工作线并行和按实际容量调度，不设后台完成时限；推送 GitHub 后不再创建电脑归档。** R1–R5 各 240k；其他位姿/组合和同协议基线按明确条件触发。历史结果保留，旧“只离线、不新训 DN”范围不再限制本轮已授权实验。
+**关键结论：各组件已经能运行，但可信真实闭环尚未成立。** PushT视频出现参考轮廓疑似跟到末端的身份切换，旧毫米级精度与probe增益需重新验证；R3覆盖/来源/门限混杂，C2/C3轨迹相同，当前大厅动作展示使用合成代理。v2将分开检验灵波深度与表征、构建真正共享几何/碰撞/外观的世界，验证停止观测后的预测与真实数据效用。
+
+执行A–F六条逻辑工作线，N0–N3×3seeds完整DN对照、真实RGB-D交互、配对生成与5seed数据效用并行；相同输入/零干预组去重。重GPU并发按实测吞吐从2–3增加，D/E主闭环优先获得可用槽。**不设后台墙钟完成时间，不自动关机，推GitHub后不新建电脑归档。** VLA/VA/World基础模型训练继续暂缓。
+
+第一轮[完整结果](reports/interactive-world/20261128-v1/final/report.md)、[完成状态](reports/interactive-world/latest.json)与[原计划](docs/17_interactive_world_plan.md)保持冻结，不按旧启动词重跑；原README的“新的训练/仿真尚未执行”仅适用于当时计划提交，现已纠正。
 
 **2026-11-28 大厅 LingBot 离线实验已完成。** Depth 完成 1,478 张无人工遮挡训练图和 60 次固定遮挡推理。Map 2 在三个独立序列中分别输出 256、1,478 和 1,846 帧，最后一项包含留出 RGB。图像、视频、轨迹和单因素对照建议见[中文结果](reports/lingbot-depth-map/20261128-v1/README.md)。[状态](reports/lingbot-depth-map/latest.json) · [完整计划](docs/16_lingbot_depth_map_plan.md) · [执行提示词](prompts/lingbot_depth_map_20261128.md) · [机器协议](configs/lingbot_depth_map_protocol.json)。
 
@@ -20,7 +24,8 @@
 
 ## 当前状态
 
-- 2026-11-28：完成现状/短视频复核和 Map 尺度诊断，建立六线并行的交互世界新阶段；本次提交是研究审阅、计划和启动材料，不是新一轮训练/仿真完成回执。
+- 2026-11-29：完成第一轮后续审计、关键视频标签故障定位、数值重算与KnockGS公开CPU参数示例复现；发布v2整批实验计划与启动词。无新增AutoDL执行声明。
+- 2026-11-28：建立六线交互世界第一轮，随后于11-29完成；原计划发布与实际完成回执分别保留。
 - 2026-11-18：建立复现计划、执行约束、协议配置和只读环境检查脚本。
 - 2026-11-18：依据用户最新授权，将执行约定、配置和 Codex 提示词同步改为使用实例全部 CPU/GPU 资源。
 - 目标 AutoDL 已完成盘点，独立 Python 3.10 环境及 VR Room iPhone/Faro 几何包已就位。该场景的实测阶段、checkpoint 和指标见 [VR Room 历史运行状态](reports/latest_status.json)，该文件不代表大厅 B3 或 LingBot 的当前状态。下文列出的协议数值为目标值。
@@ -40,7 +45,7 @@
 
 ## 从这里开始
 
-执行当前任务请完整读取 [可校准交互世界计划](docs/17_interactive_world_plan.md)、[协议](configs/interactive_world_protocol.json)与[完整启动提示词](prompts/interactive_world_20261128.md)。先盘点当前实例的真实资产和进程，恢复必要数据/环境，再并行推进 A–F；不得把既有路径当成现存证据。每日进度写入 [DAILY_RESEARCH_LOG.md](DAILY_RESEARCH_LOG.md)。
+执行当前任务请完整读取 [v2可校准交互世界计划](docs/18_interactive_world_v2_plan.md)、[v2协议](configs/interactive_world_v2_protocol.json)与[完整启动提示词](prompts/interactive_world_20261129.md)。先盘点当前实例的真实资产和进程，恢复必要数据/环境，再并行推进 A–F；不得把既有路径当成现存证据。每日进度写入 [DAILY_RESEARCH_LOG.md](DAILY_RESEARCH_LOG.md)。
 
 已完成的 [LingBot 离线计划](docs/16_lingbot_depth_map_plan.md)作为历史基线保留。最新 [大厅全程录像回执](reports/lingbot-depth-map/20261128-v1/hall_recording.json)登记 6 分 19.075 秒离线视频；16:33 的执行回执记录旧查看器与端口转发已关闭，不再假定 localhost 服务在线。
 

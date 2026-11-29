@@ -1,0 +1,407 @@
+{
+  "upstream": "https://github.com/TuojingAI/KnockGS",
+  "commit": "d922f0c8cd8d63de87e5c4812362c7a835b41a4a",
+  "scope": "Official CPU precomputed Ficus feature-to-parameter fixture only; no MPM, no physical response simulation, no Probe B, no robot execution",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "library_rows": 54,
+  "query_rows": 5,
+  "query_has_parameter_labels": false,
+  "all_upstream_git_blob_identities_match": true,
+  "official_regression": "2 unittest cases passed; 25 archived predictions matched and synthetic descriptor checked",
+  "mean_joint_error_percent": {
+    "fixed_default": 27.31263132578922,
+    "response_nearest": 5.0961921850079746,
+    "response_knn": 3.7085449822833487,
+    "global_ridge": 3.7158181629762708,
+    "local_ridge": 0.6290897581182616
+  },
+  "rows": [
+    {
+      "case": "target_001",
+      "method": "fixed_default",
+      "E_scale": 1.0,
+      "density_scale": 1.0,
+      "E_error_percent": 5.263157894736848,
+      "density_error_percent": 25.92592592592593,
+      "joint_error_percent": 15.59454191033139,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_001",
+      "method": "response_nearest",
+      "E_scale": 0.85,
+      "density_scale": 1.35,
+      "E_error_percent": 10.526315789473681,
+      "density_error_percent": 0.0,
+      "joint_error_percent": 5.263157894736841,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_001",
+      "method": "response_knn",
+      "E_scale": 0.882678827847039,
+      "density_scale": 1.3945609682759765,
+      "E_error_percent": 7.086439173995891,
+      "density_error_percent": 3.3008124648871435,
+      "joint_error_percent": 5.193625819441517,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_001",
+      "method": "global_ridge",
+      "E_scale": 0.9600263981795364,
+      "density_scale": 1.378568434919615,
+      "E_error_percent": 1.0554103346880457,
+      "density_error_percent": 2.1161803644159196,
+      "joint_error_percent": 1.5857953495519825,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_001",
+      "method": "local_ridge",
+      "E_scale": 0.9567189635593327,
+      "density_scale": 1.355664930486588,
+      "E_error_percent": 0.7072593220350284,
+      "density_error_percent": 0.41962448048799206,
+      "joint_error_percent": 0.5634419012615102,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_002",
+      "method": "fixed_default",
+      "E_scale": 1.0,
+      "density_scale": 1.0,
+      "E_error_percent": 66.66666666666667,
+      "density_error_percent": 39.39393939393939,
+      "joint_error_percent": 53.03030303030303,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_002",
+      "method": "response_nearest",
+      "E_scale": 0.65,
+      "density_scale": 1.75,
+      "E_error_percent": 8.333333333333341,
+      "density_error_percent": 6.060606060606066,
+      "joint_error_percent": 7.1969696969697035,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_002",
+      "method": "response_knn",
+      "E_scale": 0.6212564517105984,
+      "density_scale": 1.646290645803465,
+      "E_error_percent": 3.542741951766404,
+      "density_error_percent": 0.22480934524454263,
+      "joint_error_percent": 1.8837756485054733,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_002",
+      "method": "global_ridge",
+      "E_scale": 0.647853186108727,
+      "density_scale": 1.6037013094035204,
+      "E_error_percent": 7.9755310181211705,
+      "density_error_percent": 2.805981248271485,
+      "joint_error_percent": 5.390756133196328,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_002",
+      "method": "local_ridge",
+      "E_scale": 0.6177950263823295,
+      "density_scale": 1.6495502204555863,
+      "E_error_percent": 2.9658377303882584,
+      "density_error_percent": 0.0272593663280975,
+      "joint_error_percent": 1.496548548358178,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_003",
+      "method": "fixed_default",
+      "E_scale": 1.0,
+      "density_scale": 1.0,
+      "E_error_percent": 4.761904761904765,
+      "density_error_percent": 9.090909090909099,
+      "joint_error_percent": 6.926406926406932,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_003",
+      "method": "response_nearest",
+      "E_scale": 0.95,
+      "density_scale": 1.1,
+      "E_error_percent": 9.52380952380953,
+      "density_error_percent": 0.0,
+      "joint_error_percent": 4.761904761904765,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_003",
+      "method": "response_knn",
+      "E_scale": 0.9715122161145696,
+      "density_scale": 1.1,
+      "E_error_percent": 7.47502703670766,
+      "density_error_percent": 0.0,
+      "joint_error_percent": 3.73751351835383,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_003",
+      "method": "global_ridge",
+      "E_scale": 1.0456667306542893,
+      "density_scale": 1.1602258138040051,
+      "E_error_percent": 0.4126923186391206,
+      "density_error_percent": 5.475073982182276,
+      "joint_error_percent": 2.943883150410698,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_003",
+      "method": "local_ridge",
+      "E_scale": 1.0512774305531698,
+      "density_scale": 1.1068125740404142,
+      "E_error_percent": 0.12166005268283389,
+      "density_error_percent": 0.6193249127649211,
+      "joint_error_percent": 0.37049248272387747,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_004",
+      "method": "fixed_default",
+      "E_scale": 1.0,
+      "density_scale": 1.0,
+      "E_error_percent": 24.999999999999993,
+      "density_error_percent": 37.50000000000001,
+      "joint_error_percent": 31.25,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_004",
+      "method": "response_nearest",
+      "E_scale": 0.85,
+      "density_scale": 1.65,
+      "E_error_percent": 6.249999999999992,
+      "density_error_percent": 3.124999999999989,
+      "joint_error_percent": 4.68749999999999,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_004",
+      "method": "response_knn",
+      "E_scale": 0.8824379672414573,
+      "density_scale": 1.5584966013576231,
+      "E_error_percent": 10.304745905182155,
+      "density_error_percent": 2.5939624151485594,
+      "joint_error_percent": 6.449354160165358,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_004",
+      "method": "global_ridge",
+      "E_scale": 0.8471551045152258,
+      "density_scale": 1.5661397585681949,
+      "E_error_percent": 5.894388064403219,
+      "density_error_percent": 2.116265089487826,
+      "joint_error_percent": 4.005326576945523,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_004",
+      "method": "local_ridge",
+      "E_scale": 0.8040231264681656,
+      "density_scale": 1.6048589049845203,
+      "E_error_percent": 0.5028908085207007,
+      "density_error_percent": 0.303681561532515,
+      "joint_error_percent": 0.40328618502660785,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_005",
+      "method": "fixed_default",
+      "E_scale": 1.0,
+      "density_scale": 1.0,
+      "E_error_percent": 42.85714285714287,
+      "density_error_percent": 16.666666666666664,
+      "joint_error_percent": 29.761904761904766,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_005",
+      "method": "response_nearest",
+      "E_scale": 0.75,
+      "density_scale": 1.2,
+      "E_error_percent": 7.1428571428571495,
+      "density_error_percent": 0.0,
+      "joint_error_percent": 3.5714285714285747,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_005",
+      "method": "response_knn",
+      "E_scale": 0.6893202559590291,
+      "density_scale": 1.2123748057171493,
+      "E_error_percent": 1.52567772013869,
+      "density_error_percent": 1.031233809762444,
+      "joint_error_percent": 1.278455764950567,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_005",
+      "method": "global_ridge",
+      "E_scale": 0.7304315191201608,
+      "density_scale": 1.2595115920229394,
+      "E_error_percent": 4.347359874308692,
+      "density_error_percent": 4.959299335244953,
+      "joint_error_percent": 4.653329604776823,
+      "clipped": false,
+      "fallback": ""
+    },
+    {
+      "case": "target_005",
+      "method": "local_ridge",
+      "E_scale": 0.6986407322615709,
+      "density_scale": 1.2051501388914287,
+      "E_error_percent": 0.19418110548987044,
+      "density_error_percent": 0.4291782409523992,
+      "joint_error_percent": 0.3116796732211348,
+      "clipped": false,
+      "fallback": ""
+    }
+  ],
+  "source_files": [
+    {
+      "path": "CODE_RELEASE.md",
+      "git_blob_sha1": "f3b4cfc0a20a00f1579957037148fffe3effe6b7",
+      "bytes": 4796,
+      "actual_bytes": 4796,
+      "actual_git_blob_sha1": "f3b4cfc0a20a00f1579957037148fffe3effe6b7",
+      "sha256": "d74e9ffde00b206f3d878f1dd227f1e0c3f7b121fd062db9ac9f7cf4ce7612b8",
+      "matches": true
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "e17957eb8a59965966472bb38fe4cc88f677dcaa",
+      "bytes": 4526,
+      "actual_bytes": 4526,
+      "actual_git_blob_sha1": "e17957eb8a59965966472bb38fe4cc88f677dcaa",
+      "sha256": "f35695570b3b50fe1b9f2176aa17fb5d0703fbf53376ab5ac3b9bd80da6258b2",
+      "matches": true
+    },
+    {
+      "path": "examples/ficus/expected_predictions.csv",
+      "git_blob_sha1": "9769b38083e44e42cd7cad666306d51371cf71d2",
+      "bytes": 2101,
+      "actual_bytes": 2101,
+      "actual_git_blob_sha1": "9769b38083e44e42cd7cad666306d51371cf71d2",
+      "sha256": "a7a1a0d3ba721b00b3e330dd70d6c8e6ffcb498d494ee84e1ed15040b17d66b0",
+      "matches": true
+    },
+    {
+      "path": "examples/ficus/ground_truth.csv",
+      "git_blob_sha1": "df4b9bb418f0231e23b0eef1c254c3ada0e856dc",
+      "bytes": 131,
+      "actual_bytes": 131,
+      "actual_git_blob_sha1": "df4b9bb418f0231e23b0eef1c254c3ada0e856dc",
+      "sha256": "761f98b5fe57564bc5e1db8313f1094c332e69c95338422202930f328ca20dcf",
+      "matches": true
+    },
+    {
+      "path": "examples/ficus/library.csv",
+      "git_blob_sha1": "95baba5834a406d848ea2fb36c016a7e2240f23b",
+      "bytes": 6782,
+      "actual_bytes": 6782,
+      "actual_git_blob_sha1": "95baba5834a406d848ea2fb36c016a7e2240f23b",
+      "sha256": "345c97911f195c35c26c6a2834543799e5c9361a734513fbc417b685791f9516",
+      "matches": true
+    },
+    {
+      "path": "examples/ficus/queries.csv",
+      "git_blob_sha1": "e859baa69d10fcd5ee6a273418e630e2fd5feadc",
+      "bytes": 683,
+      "actual_bytes": 683,
+      "actual_git_blob_sha1": "e859baa69d10fcd5ee6a273418e630e2fd5feadc",
+      "sha256": "a8d2814afccc6c94cb659a02716e5ed3afebd5c2dd498cb65396bc7ee079827e",
+      "matches": true
+    },
+    {
+      "path": "requirements.txt",
+      "git_blob_sha1": "999acfcc0cbf9f27280f7315b71d70c23cabe2a0",
+      "bytes": 15,
+      "actual_bytes": 15,
+      "actual_git_blob_sha1": "999acfcc0cbf9f27280f7315b71d70c23cabe2a0",
+      "sha256": "105a25c9a24a53a42b52ccc93f930e1ea4a88b42372d440ae7c1b82c3a8b2c64",
+      "matches": true
+    },
+    {
+      "path": "response_calibration/__init__.py",
+      "git_blob_sha1": "52935f71fea1a2772881c9618494f410c44a05b5",
+      "bytes": 62,
+      "actual_bytes": 62,
+      "actual_git_blob_sha1": "52935f71fea1a2772881c9618494f410c44a05b5",
+      "sha256": "e9876952b6fc9433c73061c0858d14a3235fc571b073fa294bd281067b3bcbc8",
+      "matches": true
+    },
+    {
+      "path": "response_calibration/__main__.py",
+      "git_blob_sha1": "d36234fdd53030d262a8084c77880aaa90855294",
+      "bytes": 2619,
+      "actual_bytes": 2619,
+      "actual_git_blob_sha1": "d36234fdd53030d262a8084c77880aaa90855294",
+      "sha256": "0f44e7d5a60797e91ec5ff4eef95ff9a226374cf1fa03f8b784152e96336c739",
+      "matches": true
+    },
+    {
+      "path": "response_calibration/calibration.py",
+      "git_blob_sha1": "6f07690d5b4eb2a6f067d4ad8861ab311419c89d",
+      "bytes": 5000,
+      "actual_bytes": 5000,
+      "actual_git_blob_sha1": "6f07690d5b4eb2a6f067d4ad8861ab311419c89d",
+      "sha256": "c1a8670322b6f237e1e71ab5b0808e8cd6bd30f7f086defffb682dff1ff2cb62",
+      "matches": true
+    },
+    {
+      "path": "response_calibration/features.py",
+      "git_blob_sha1": "5286e24585ac93253d30731e29c948836638bd69",
+      "bytes": 3267,
+      "actual_bytes": 3267,
+      "actual_git_blob_sha1": "5286e24585ac93253d30731e29c948836638bd69",
+      "sha256": "9049056c1ab1325fd35721a177dc24b1d07410fb22bad8e11dab850e015f7fcc",
+      "matches": true
+    },
+    {
+      "path": "tests/test_core.py",
+      "git_blob_sha1": "5962b0c389a4d2cee62b620c2ab7ba16982d6f08",
+      "bytes": 3394,
+      "actual_bytes": 3394,
+      "actual_git_blob_sha1": "5962b0c389a4d2cee62b620c2ab7ba16982d6f08",
+      "sha256": "f78417afb0731be69132005124a68424e3fc443de932e9d664127f6a4cf4e9d9",
+      "matches": true
+    }
+  ]
+}

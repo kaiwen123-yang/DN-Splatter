@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "run_id": "interactive-world-20261129-v2",
+  "status": "planned",
+  "plan_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "base_evidence_commit": "74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20",
+  "execution_started": false,
+  "remote_server_session_established_in_review": false,
+  "actual_v2_gpu_updates": 0,
+  "actual_v2_generated_trajectories": 0,
+  "completed_in_review": [
+    "pinned_source_and_metric_audit",
+    "published_media_hash_and_frame_inspection",
+    "numerical_reanalysis",
+    "official_KnockGS_CPU_precomputed_feature_fixture",
+    "parallel_method_review",
+    "v2_plan_and_prompt_preparation"
+  ],
+  "planned_budget_reference": "configs/interactive_world_v2_protocol.json",
+  "review": "reports/interactive-world-review/2026-11-29/README.md",
+  "lanes": {
+    "A": {
+      "status": "planned",
+      "execution_receipt": null
+    },
+    "B": {
+      "status": "planned",
+      "execution_receipt": null
+    },
+    "C": {
+      "status": "planned",
+      "execution_receipt": null
+    },
+    "D": {
+      "status": "planned",
+      "execution_receipt": null
+    },
+    "E": {
+      "status": "planned",
+      "execution_receipt": null
+    },
+    "F": {
+      "status": "planned",
+      "execution_receipt": null
+    }
+  },
+  "constraints": {
+    "wallclock_completion_deadline": null,
+    "automatic_shutdown": false,
+    "kill_at_target_time": false,
+    "new_PC_archive_after_push": false,
+    "daily_log": "DAILY_RESEARCH_LOG.md",
+    "preserve_v1_completed_results": true
+  },
+  "notes": [
+    "This file records planning only; do not infer remote execution from the publication commit.",
+    "Update actual progress from current checkpoint and evidence, without overwriting historical v1 state."
+  ]
+}

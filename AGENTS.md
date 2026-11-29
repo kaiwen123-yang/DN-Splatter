@@ -1,6 +1,26 @@
 # 本项目的执行约定
 
-## 当前任务入口：灵波支持的可校准交互世界（2026-11-28）
+## 当前任务入口：同一真实对象的可校准交互世界 v2（2026-11-29）
+
+用户继续明确授权整批推进，不再只做零碎小试。当前入口是 [docs/18_interactive_world_v2_plan.md](docs/18_interactive_world_v2_plan.md)、[configs/interactive_world_v2_protocol.json](configs/interactive_world_v2_protocol.json)、[prompts/interactive_world_20261129.md](prompts/interactive_world_20261129.md)。先读[2026-11-29日志/视频/源码审计](reports/interactive-world-review/2026-11-29/README.md)和[新文献](reports/interactive-world-review/2026-11-29/literature.md)，每日详细追加[DAILY_RESEARCH_LOG.md](DAILY_RESEARCH_LOG.md)。
+
+第一轮固定证据为74f5ccd5122fba5ca0c6843749dd0fa8cc3c6d20：六组大厅各240k、三组VR各30k已经完成，另15个probe共300k；不要依docs/17旧启动词重跑。这次提交是审计与新实施计划，v2真实状态单独写reports/interactive-world-v2/latest.json，初始planned，不覆盖第一轮completed。
+
+**本入口覆盖下面历史阶段的任务数量、并发和接续入口，通用环境隔离/证据真实性/保护原数据规则继续适用。** 完整执行A–F：条件几何和风险、空间基准、N0–N3×3seed×240k（实际等价去重）、真实对象的渲染/碰撞/动作统一接口、交互与配对数据效用、评价和资源管理。D/E核心闭环就绪时优先取得下一GPU槽，不能让12个DN一直排在前面。VLA/VA/World基础模型训练继续暂缓。
+
+PushT公开视频frame119/449有参考轮廓跟到机械臂末端的强烈疑似身份切换；旧35mm/3mm和probe增益只作为相对旧标签的历史数值。先盲审并修复标签，按fit/cal/test根hash使相关fitting/bank/generation/train/eval缓存失效。没有独立参考不能称真实GT；不能用未来对象帧、双向跟踪或全序列资产伪装在线预测。C3与C2、零孔洞VR重复组不能为占设备重跑。
+
+同一对象的真实几何必须被render/collision/step共同消费，proposal隔离、reject不污染当前状态，rollback恢复完整仿真/控制历史和资产。未知面不可直接变成确定碰撞表面；真实零更新可以是科学负结果，不为凑阳性降低证据门。数据缺少只阻塞相应分支，其他线继续。
+
+允许使用全部已分配25CPU/96GB显存/120GB主存，按实际cgroup和吞吐调度；六逻辑线并行，GPU重任务先2–3槽，再实测增加4–6，所有worker共享CPU/主存预算。**不设墙钟完成时限、noon_progress/planning_target、timeout/watchdog到点强杀或自动关机。** 固定epoch/步数预算照常执行；实际错误保存状态修复，不能以赶时间缩数据、分辨率或更新量。
+
+用户已有Piper H、腕部DC1及50条数据；只读复用冻结标定/40train10val。已发布载荷未含depth，action为未来实测关节而非发送命令，不执行机器人动作、不重做整套标定。未经核验不得假设另有同步Z。
+
+总状态/日记/提交由一个coordinator单写，各worker写lane事件。根日记按Asia/Shanghai日期，详细解释目标、实际改动、输入身份、问题原因、修复、指标分母、失败、资源和恢复入口；高频进度写JSONL。小代码/JSON/预览推本GitHub仓库并读回commit核验；大数据/模型/全视频留服务器列路径、字节和SHA-256。**推送后不再在用户电脑新建归档，不删除服务器资产，不force push。**
+
+无服务器会话时报告明确访问阻塞，只能称已完成审计/CPU复算/计划发布，不能声称GPU实验已启动。获得现有授权连接后持续完成完整矩阵与评价，不以装环境/启动tmux/短测试代替交付。
+
+## 第一轮已完成：灵波支持的可校准交互世界历史入口（2026-11-28）
 
 用户已将目标扩展为：从真实场景重建出能接受动作、随交互校准、生成有效训练数据的可交互世界。当前完整入口为 [docs/17_interactive_world_plan.md](docs/17_interactive_world_plan.md)、[configs/interactive_world_protocol.json](configs/interactive_world_protocol.json)、[prompts/interactive_world_20261128.md](prompts/interactive_world_20261128.md)。先读 [现状/视频复核](reports/interactive-world-review/2026-11-28/README.md) 与 [文献](reports/interactive-world-review/2026-11-28/literature.md)，持续维护根目录 [DAILY_RESEARCH_LOG.md](DAILY_RESEARCH_LOG.md)。
 

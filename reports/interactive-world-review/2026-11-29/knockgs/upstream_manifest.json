@@ -1,0 +1,66 @@
+{
+  "upstream": "https://github.com/TuojingAI/KnockGS",
+  "commit": "d922f0c8cd8d63de87e5c4812362c7a835b41a4a",
+  "files": [
+    {
+      "path": "CODE_RELEASE.md",
+      "git_blob_sha1": "f3b4cfc0a20a00f1579957037148fffe3effe6b7",
+      "bytes": 4796
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "e17957eb8a59965966472bb38fe4cc88f677dcaa",
+      "bytes": 4526
+    },
+    {
+      "path": "examples/ficus/expected_predictions.csv",
+      "git_blob_sha1": "9769b38083e44e42cd7cad666306d51371cf71d2",
+      "bytes": 2101
+    },
+    {
+      "path": "examples/ficus/ground_truth.csv",
+      "git_blob_sha1": "df4b9bb418f0231e23b0eef1c254c3ada0e856dc",
+      "bytes": 131
+    },
+    {
+      "path": "examples/ficus/library.csv",
+      "git_blob_sha1": "95baba5834a406d848ea2fb36c016a7e2240f23b",
+      "bytes": 6782
+    },
+    {
+      "path": "examples/ficus/queries.csv",
+      "git_blob_sha1": "e859baa69d10fcd5ee6a273418e630e2fd5feadc",
+      "bytes": 683
+    },
+    {
+      "path": "requirements.txt",
+      "git_blob_sha1": "999acfcc0cbf9f27280f7315b71d70c23cabe2a0",
+      "bytes": 15
+    },
+    {
+      "path": "response_calibration/__init__.py",
+      "git_blob_sha1": "52935f71fea1a2772881c9618494f410c44a05b5",
+      "bytes": 62
+    },
+    {
+      "path": "response_calibration/__main__.py",
+      "git_blob_sha1": "d36234fdd53030d262a8084c77880aaa90855294",
+      "bytes": 2619
+    },
+    {
+      "path": "response_calibration/calibration.py",
+      "git_blob_sha1": "6f07690d5b4eb2a6f067d4ad8861ab311419c89d",
+      "bytes": 5000
+    },
+    {
+      "path": "response_calibration/features.py",
+      "git_blob_sha1": "5286e24585ac93253d30731e29c948836638bd69",
+      "bytes": 3267
+    },
+    {
+      "path": "tests/test_core.py",
+      "git_blob_sha1": "5962b0c389a4d2cee62b620c2ab7ba16982d6f08",
+      "bytes": 3394
+    }
+  ]
+}
